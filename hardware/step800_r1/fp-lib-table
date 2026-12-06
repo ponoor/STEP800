@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "step800_r1") (type "KiCad") (uri "${KIPRJMOD}/step800_r1.pretty") (options "") (descr "Footprints exported from the Eagle r1 board (verified against Eagle packages)"))
+)

@@ -1,0 +1,122 @@
+(footprint "WJ25C-B-7.62-2P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Ningbo Kangnex Elec WJ25C-B-7.62-2P\n\nhttps://lcsc.com/product-detail/Barrier-Terminal-Blocks_Ningbo-Kangnex-Elec-WJ25C-B-7-62-2P_C8422.html LCSC Barrier Block 2 2 0.300\"(7.62mm) 14-22 AWG P=7.62mm Barrier Terminal Blocks RoHS")
+	(property "Reference" "REF**"
+		(at -8.38 -7)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "WJ25C-B-7.62-2P"
+		(at -8.38 7)
+		(unlocked yes)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(attr through_hole)
+	(fp_line
+		(start -8.37 6.75)
+		(end -8.37 -6.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.37 6.75)
+		(end -8.37 6.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start -8.37 -6.75)
+		(end 8.37 -6.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(fp_line
+		(start 8.37 -6.75)
+		(end 8.37 6.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+	)
+	(pad "P$1" thru_hole rect
+		(at -3.81 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0)
+		(thermal_bridge_angle 0)
+	)
+	(pad "P$2" thru_hole roundrect
+		(at 3.81 0)
+		(size 2.25 2.25)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(chamfer_ratio 0.2928932188)
+		(chamfer top_left top_right bottom_left bottom_right)
+		(solder_mask_margin 0)
+		(thermal_bridge_angle 0)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ25C-B-7.62-2P.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

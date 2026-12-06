@@ -89,7 +89,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "01387085-321e-46ab-820b-846c06fb5a10")
 		(at 188.8311 119.4436 180)
@@ -142,6 +142,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.4 -0.7)
@@ -254,8 +255,19 @@
 			(uuid "dcc3f54b-c2a2-4ed8-b6c7-baa97a114e1b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "02a9b757-6ff3-47ce-b7fb-9cce0b84972b")
 		(at 168.5111 84.3916 90)
@@ -308,6 +320,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -397,8 +410,19 @@
 			(uuid "e9af38f7-d988-49cf-9697-57c76a876d78")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "039bf47a-9db5-4c88-a0d3-06694747703d")
 		(at 171.9401 123.8886)
@@ -451,6 +475,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -540,8 +565,19 @@
 			(uuid "a01433fa-adde-465d-a705-706fbc0578e7")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "041f4a05-9f8c-4d64-a44c-1173542c7776")
 		(at 178.6711 74.9936 -90)
@@ -594,6 +630,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -683,65 +720,19 @@
 			(uuid "6c0e9e7e-c9ae-40a9-b6c7-f31facbc9fa9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "dummyfp4"
-		(layer "F.Cu")
-		(uuid "0581c4cc-7a5c-479d-bdbf-9200b8ad4e1b")
-		(at 201.5011 150.0036)
-		(property "Reference" "UNK_HOLE_4"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b61a9d46-5c8b-4fbc-b5b4-26f4c50991bd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "f91e1c60-3450-4c17-a3cf-0f02b756668e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "14609159-72f2-47e8-b16a-7ab737162c99")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "76a40ac1-3a7f-45b9-b796-f40a7da8a61a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 4 4)
-			(drill 4)
-			(layers "*.Cu" "*.Mask")
-			(uuid "02d55f5b-a70e-4369-9a9c-e30905eca1de")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "08934049-7c07-4d9b-bb81-7a34d9eb4ea0")
 		(at 124.1881 102.9336)
@@ -794,6 +785,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -914,8 +906,19 @@
 			(uuid "0f3340fd-cd59-4c8a-acc0-cf72ee48e6e6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "09288fcb-ea76-43da-9cba-7205a3aac193")
 		(at 191.3711 129.6036 180)
@@ -968,6 +971,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5 -2)
@@ -1549,8 +1553,19 @@
 			(uuid "a2ad1fbb-20fa-4617-b251-6d6695466b63")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "TSSOP16"
+	(footprint "step800_r1:TSSOP16"
 		(layer "F.Cu")
 		(uuid "09d52a8c-80d7-442f-b7b8-34699907a7cc")
 		(at 105.2651 115.6336)
@@ -1603,6 +1618,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.5 -2.2)
@@ -1837,8 +1853,19 @@
 			(uuid "12260ec4-d78e-4247-8aa0-fc7dfd555638")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "0b755830-bf0e-49c6-8fc6-7eb8c73a3237")
 		(at 117.7111 101.1556 90)
@@ -1891,6 +1918,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.2675 -0.839)
@@ -2011,8 +2039,19 @@
 			(uuid "00972eb3-5919-44f9-acd5-b8cbe9c847a9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "0d3256e9-c6bd-44a5-bd58-387f788958ba")
 		(at 131.6811 129.6036)
@@ -2065,6 +2104,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.889 -1.651)
@@ -2141,8 +2181,19 @@
 			(uuid "cb1e83d5-807d-4dbf-8377-afc1534bad2b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "0e337f18-5b31-4a43-bc39-7c3239012086")
 		(at 180.1951 130.8736 90)
@@ -2194,6 +2245,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -2258,65 +2310,19 @@
 			(uuid "8a933d78-6cae-4ea0-92e7-854742fd3294")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "dummyfp0"
-		(layer "F.Cu")
-		(uuid "0e3f6e86-ac9e-4a34-995b-44e160366d1a")
-		(at 113.5011 60.0036)
-		(property "Reference" "UNK_HOLE_0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "146f870a-6b19-43b5-abc1-37fb723926d1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "3c2fc2fd-badf-4e95-94a9-3a0b50c015c7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "63c20ad0-1719-461d-bbac-f46c045dfa2f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1bb72df2-d4b4-4663-99dc-ed4219499c6d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 2.05 2.05)
-			(drill 2.05)
-			(layers "*.Cu" "*.Mask")
-			(uuid "e7683ed2-d90f-4bc1-a39d-16a277890fa5")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "0ecdc11a-3a14-4cf4-899c-4f25ea95dab7")
 		(at 115.1711 91.5036 180)
@@ -2369,6 +2375,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -2489,8 +2496,19 @@
 			(uuid "f5083f25-6df2-4012-bd3f-58820d620c31")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "0f09d689-147e-4d6b-b43d-7af9302d3a7d")
 		(at 138.0311 69.9136)
@@ -2543,6 +2561,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -8.215 -4.4)
@@ -2654,8 +2673,19 @@
 			(uuid "ca19aed5-b556-4ccc-b9b5-0ef339337e80")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "0f2ddab6-4b50-4a0d-90a6-8433f4d9ab1e")
 		(at 117.8381 87.6936 180)
@@ -2708,6 +2738,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -2828,8 +2859,19 @@
 			(uuid "2ab62052-b011-4b9a-b419-887041f37203")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "0f3fe948-69f1-45f2-941a-ab523d9d2a48")
 		(at 162.1611 119.4436 -90)
@@ -2881,6 +2923,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.95 3.4)
@@ -3086,8 +3129,19 @@
 			(uuid "061c9921-3d3c-4d92-8e35-7d3a715fd8ab")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "10461e9c-8e5a-4b34-89f0-dbf42165b56e")
 		(at 143.1111 74.9936 -90)
@@ -3140,6 +3194,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -3229,71 +3284,19 @@
 			(uuid "1382a06b-14d0-4723-9bf9-6645a6e7667d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "FIDUCIAL-1X2"
-		(layer "F.Cu")
-		(uuid "10d54d3b-dccd-4055-aecb-a61695c62e0b")
-		(at 98.5011 60.0036)
-		(property "Reference" "FD2"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "dbc206f0-5fea-4a0e-be17-7fd7b6265ac4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "FIDUCIAL1X2"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "75b9d4f8-d512-4d1a-b38e-2f0c755ca85d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bd8359d4-ec48-4912-b536-0a2a66559f88")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68afd162-a0d8-42dd-919f-4572fc905183")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "1" smd roundrect
-			(at 0 0)
-			(size 1 1)
-			(layers "F.Cu" "F.Mask")
-			(roundrect_rratio 0.5)
-			(solder_mask_margin 0)
-			(solder_paste_margin 0)
-			(thermal_bridge_angle 0)
-			(uuid "116ecd44-59b8-4b99-83f4-9080d0b36d6f")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "12a5ef15-a5cb-48d8-ac5f-e050ec92d0aa")
 		(at 189.7201 123.8886)
@@ -3346,6 +3349,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -3435,8 +3439,19 @@
 			(uuid "99706334-c744-494f-bea4-6e776aedbcdb")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "12ce1e9d-6b85-4d30-9fe6-0f81a5fc9909")
 		(at 111.3611 92.7736 180)
@@ -3488,6 +3503,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -3552,8 +3568,19 @@
 			(uuid "bb313b36-9abd-4e3c-a468-d36b5a299b88")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "13f7db85-bca4-461b-a893-b8c0622100e3")
 		(at 119.1081 102.9336 180)
@@ -3606,6 +3633,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -3726,8 +3754,19 @@
 			(uuid "6835752c-2fa4-4652-a02f-0be49ef7523e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "16e63ad7-9dd2-44e1-bb07-1421d6fead9d")
 		(at 168.5111 134.6836 90)
@@ -3780,6 +3819,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -3869,8 +3909,19 @@
 			(uuid "64985212-a537-4025-a84c-34d84bf46e17")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "16f955d8-831a-459d-9d70-a87da76725fd")
 		(at 109.8371 84.6456 180)
@@ -3923,6 +3974,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -4043,8 +4095,19 @@
 			(uuid "e6cd73b7-6768-401b-80a6-71ca65c8bc74")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "177d9bf9-c1d2-4a5f-9eed-10d7a9930f38")
 		(at 136.7611 91.5036 180)
@@ -4097,6 +4160,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -4217,8 +4281,19 @@
 			(uuid "e2132135-3d5e-44ec-a418-173220f3305c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SKRP"
+	(footprint "step800_r1:SKRP"
 		(layer "F.Cu")
 		(uuid "19435ef1-4e0a-4c4a-b1bc-2e605ecf1a99")
 		(at 107.5011 97.0036)
@@ -4271,6 +4346,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.3 -1.6)
@@ -4497,8 +4573,19 @@
 			(uuid "5afc4d70-dae2-459c-887d-04c4dce72009")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/ALPS_SKRPABE010.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "196962ae-9bb9-4080-b9b0-5ea356ab5ad7")
 		(at 143.1111 134.6836 -90)
@@ -4551,6 +4638,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -4640,8 +4728,19 @@
 			(uuid "c4ee5ff1-6b57-43e5-9480-be27d626ca42")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CRYSTAL-3.2-2.5"
+	(footprint "step800_r1:CRYSTAL-3.2-2.5"
 		(layer "F.Cu")
 		(uuid "19fbd8b5-d360-4f46-9742-bc583797f764")
 		(at 121.6481 102.9336)
@@ -4693,6 +4792,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -1.25)
@@ -4815,8 +4915,19 @@
 			(uuid "ffaf00a9-eb51-4256-b3c8-259858463d59")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "1b83849f-fd0c-4dec-a9b0-232e7e794a80")
 		(at 171.0511 119.4436 180)
@@ -4869,6 +4980,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.4 -0.7)
@@ -4981,8 +5093,19 @@
 			(uuid "a2dbbcbc-7c9a-4b50-9861-d48f1d93cfaa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "1c9a4aab-c5f6-41fc-8640-36ee1870795f")
 		(at 167.2411 129.6036)
@@ -5035,6 +5158,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.889 -1.651)
@@ -5111,8 +5235,19 @@
 			(uuid "e94197b0-4476-46f5-99f2-295a230aa235")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "1d0494f0-e9e4-4146-9c99-55a3fae60760")
 		(at 92.3111 95.3136 90)
@@ -5164,6 +5299,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -5228,8 +5364,19 @@
 			(uuid "d9ca7f05-b0e2-4ddc-8506-fcdcc2e6b4f0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CONV_P78E05-1000"
+	(footprint "step800_r1:CONV_P78E05-1000"
 		(layer "F.Cu")
 		(uuid "1d4a5cfb-56ef-4482-bed7-619b79b1f7da")
 		(at 120.2511 141.7956)
@@ -5281,6 +5428,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.8 -5.7)
@@ -5458,8 +5606,19 @@
 			(uuid "74650bfc-863b-441e-a72e-79acb8b304ec")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/CUI_P78E05-1000.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "1f7a9b4b-8224-4f6f-a709-680f10e4c6e6")
 		(at 193.9111 92.9006 -90)
@@ -5512,6 +5671,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -5601,8 +5761,19 @@
 			(uuid "e962c4c1-8f0b-4f58-b345-c5b6a00ae2fd")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "20954a4f-0314-4e10-98f5-ca1424b8a955")
 		(at 160.8911 74.9936 -90)
@@ -5655,6 +5826,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -5744,8 +5916,19 @@
 			(uuid "09000ec2-64a6-4039-b1c0-08e8367b5a64")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "21916e59-4869-4f2c-9b23-bd26d2a88cd4")
 		(at 143.1111 85.1536 -90)
@@ -5798,6 +5981,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -5887,8 +6071,19 @@
 			(uuid "a5e15c8e-a0fb-4fe9-87a7-ea9cea4fe419")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "22a6693f-1c2c-48ea-9043-30a6252d9d8c")
 		(at 182.4811 126.0476 180)
@@ -5940,6 +6135,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 -0.2)
@@ -6208,8 +6404,19 @@
 			(uuid "5330ab10-7324-4823-8a32-0daebd3b1c60")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "22ebbb91-9894-42bb-8fc4-0404f9d292a0")
 		(at 155.8111 139.7636 180)
@@ -6262,6 +6469,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.215 2.8)
@@ -6373,8 +6581,19 @@
 			(uuid "451ddcd9-02f6-4e1a-a882-36e8fbce8856")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "23efda1a-66ff-4b04-9c3a-7d8a82b1b1de")
 		(at 191.3711 69.9136)
@@ -6427,6 +6646,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -8.215 -4.4)
@@ -6538,8 +6758,19 @@
 			(uuid "7c79a011-5a33-4caf-ba01-e2fdbcc9bb0f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "2458090e-7328-484b-bc5a-b603aa14ca6a")
 		(at 129.1411 97.8536 -90)
@@ -6592,6 +6823,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -6712,8 +6944,19 @@
 			(uuid "9b900b3d-e639-4d42-9176-8fe2ab1011ac")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "24b28a28-0ae9-4fe1-be96-de15f5ee0880")
 		(at 110.3451 81.9786 -90)
@@ -6766,6 +7009,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -6886,8 +7130,19 @@
 			(uuid "77502323-16e3-4ed5-82f4-0ebda106650a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "2785c1f1-a07b-463e-a62e-d15e7dc4d4b3")
 		(at 110.2181 87.6936)
@@ -6939,6 +7194,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -7003,8 +7259,19 @@
 			(uuid "3325264f-b800-4bfd-b245-e90d1adf18a0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "283af235-c3fa-4981-8194-671051344c38")
 		(at 146.9211 126.0476 180)
@@ -7056,6 +7323,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 -0.2)
@@ -7324,8 +7592,19 @@
 			(uuid "0aafb22b-20ff-41ff-a55c-9eef4b2f1fe9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "284a0a5d-704c-449d-8a85-d5b39e9eb635")
 		(at 138.0311 139.7636 180)
@@ -7378,6 +7657,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.215 2.8)
@@ -7489,8 +7769,19 @@
 			(uuid "0a5c8241-8691-4b33-9785-3946e2305795")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "28d3879f-20d1-46bb-9e11-ef0d546a0344")
 		(at 185.0211 90.2336 90)
@@ -7542,6 +7833,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4 -3.2)
@@ -7747,8 +8039,19 @@
 			(uuid "2182879d-da50-4d98-a90d-6b8fac5f438f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "2938e827-a245-4878-92df-6c75039899ad")
 		(at 192.6411 118.1736)
@@ -7801,6 +8104,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -7921,8 +8225,19 @@
 			(uuid "671adb9e-aa5f-407b-9784-0929a8948345")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "2afc47f0-23b1-4788-b9ab-95b7aaa9ee2e")
 		(at 166.9871 81.3436 -90)
@@ -7974,6 +8289,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -8038,8 +8354,19 @@
 			(uuid "e3d8361e-4875-4555-bcff-6af2fd4cf1de")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "2cb10505-dd74-4a16-89d5-c90b98843095")
 		(at 116.6951 112.0776)
@@ -8092,6 +8419,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -8212,8 +8540,19 @@
 			(uuid "d065b12b-8b9b-4086-a6ea-eb267a633a31")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "2cb4bb66-ebaf-43bd-9eb0-af9dc68839f0")
 		(at 174.8611 118.1736)
@@ -8266,6 +8605,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -8386,65 +8726,19 @@
 			(uuid "493363e9-0b25-4f29-9fb3-9692327ef864")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "dummyfp1"
-		(layer "F.Cu")
-		(uuid "2dd07827-d3c7-4e17-91aa-4c88b3a89162")
-		(at 188.5011 150.0036)
-		(property "Reference" "UNK_HOLE_1"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f422cd2c-f1e7-4620-8e01-653f565e9478")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "23ca576a-e5b3-4a4a-94c9-15f52969c6ed")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "07d02831-b84b-4b10-b2b5-90ac87352e0d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "daadab9b-33e3-499f-af50-d25468f589a2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 2.05 2.05)
-			(drill 2.05)
-			(layers "*.Cu" "*.Mask")
-			(uuid "5114279f-fc34-4630-a0ac-34ef5c1999b2")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "2e155765-8638-46c8-9d47-e12a8d2531da")
 		(at 110.0911 114.3636)
@@ -8497,6 +8791,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -8617,8 +8912,19 @@
 			(uuid "b53c126b-5ea4-4220-83bd-5bdfb8313042")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "3084ad15-76a6-40ac-b492-cb934a4b051b")
 		(at 150.7311 84.3916 90)
@@ -8671,6 +8977,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -8760,8 +9067,19 @@
 			(uuid "36655270-f1a5-4898-967d-8ed9987ac353")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "31816aea-1734-4fd6-9b1e-bfd78742a039")
 		(at 132.9511 134.6836 90)
@@ -8814,6 +9132,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -8903,8 +9222,19 @@
 			(uuid "5afdd7a4-9e8f-4556-865d-cc3fa802984c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "61201021621"
+	(footprint "step800_r1:61201021621"
 		(layer "F.Cu")
 		(uuid "32c1b172-82c2-4e79-8f62-f95dfc459153")
 		(at 203.8011 84.0036 90)
@@ -8957,6 +9287,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.01 -4.525)
@@ -9498,8 +9829,19 @@
 			(uuid "8b9e1bb2-424f-4678-8722-1a9c0b875c7b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/BOOMELE_2.54-2x5P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "333634d9-dc18-47b4-a466-6379936a4544")
 		(at 188.8311 110.5536 180)
@@ -9551,6 +9893,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.1 3.5)
@@ -9793,8 +10136,19 @@
 			(uuid "cc34c236-8d5f-4f67-8945-2f872cef8ca6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "WJ25C-B-7.62-2P"
+	(footprint "step800_r1:WJ25C-B-7.62-2P"
 		(layer "F.Cu")
 		(uuid "33490468-8475-4522-ad66-2f77d26e3d91")
 		(at 95.3011 129.0036 -90)
@@ -9847,6 +10201,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -8.37 6.75)
@@ -9914,8 +10269,19 @@
 			(uuid "f02ed093-ed7a-40d2-9c8f-36118b4395ea")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ25C-B-7.62-2P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "33930108-744f-47ca-8bbe-2609ddf1c8a3")
 		(at 149.2071 81.3436 -90)
@@ -9967,6 +10333,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -10031,8 +10398,19 @@
 			(uuid "75c5da9e-daf0-4c11-bbea-d988779376a9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "354c5a7c-8feb-4b70-a863-19a898a6d594")
 		(at 192.6411 124.5236 180)
@@ -10085,6 +10463,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -10205,8 +10584,19 @@
 			(uuid "a4f807d5-aa2f-4300-9833-43c58afad056")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "360a2c98-19f2-4e7b-834a-2d9112750042")
 		(at 155.8111 68.0086)
@@ -10258,6 +10648,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.2 -3.2)
@@ -10475,7 +10866,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "383b34c2-1fb4-4bd1-8a68-c2f5b2eca9b9")
 		(at 131.6811 90.2336 90)
@@ -10527,6 +10918,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4 -3.2)
@@ -10732,8 +11124,19 @@
 			(uuid "20448e12-ee3d-456c-8391-080263274cd4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "39519094-df27-4279-97e4-be8e825903cc")
 		(at 138.0311 129.6036 180)
@@ -10786,6 +11189,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5 -2)
@@ -11367,8 +11771,19 @@
 			(uuid "ac1e6e82-3866-4ee2-bb75-eaf7cdf83492")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "3a6298fe-822f-4f4c-a43f-3cb7a36c28ae")
 		(at 193.9111 90.2336)
@@ -11421,6 +11836,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 -0.7)
@@ -11533,8 +11949,19 @@
 			(uuid "56a1a573-f51e-4292-a5a0-9764499d6217")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "FC-135"
+	(footprint "step800_r1:FC-135"
 		(layer "F.Cu")
 		(uuid "3c47d90f-c266-4b27-9ee2-eea0009f2fca")
 		(at 115.1711 111.1886 -90)
@@ -11586,6 +12013,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.6 0.8)
@@ -11698,8 +12126,19 @@
 			)
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3215-2Pin_3.2x1.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "3d57d386-021d-4292-bf56-685b95b7b348")
 		(at 149.4611 129.6036)
@@ -11752,6 +12191,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.889 -1.651)
@@ -11828,8 +12268,19 @@
 			(uuid "1502eb39-64b4-4dea-875e-527836209e62")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "3ed9b31d-bbad-4a2f-8210-20db89e98ff9")
 		(at 99.9311 96.5836 180)
@@ -11881,6 +12332,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 -0.2)
@@ -12149,8 +12601,19 @@
 			(uuid "9c76eaa3-dcbb-4004-a9a7-5949361cd878")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "3f2e2bc8-69cc-41dd-80bf-2b51eaa74e18")
 		(at 158.3511 92.9006 -90)
@@ -12203,6 +12666,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -12292,8 +12756,19 @@
 			(uuid "3cd8a447-b394-4652-9376-ce1ceea4ef85")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "3f40f20b-d272-4bc9-b82f-1d2be7050f66")
 		(at 186.2911 124.5236 90)
@@ -12346,6 +12821,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -12435,8 +12911,19 @@
 			(uuid "c7bc4aa1-ad54-4a88-9883-800ac3036492")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "3f8f2ecc-77c6-49fd-8587-a03ed998ddcd")
 		(at 155.8111 80.0736)
@@ -12489,6 +12976,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5 -2)
@@ -13070,8 +13558,19 @@
 			(uuid "56bf8705-6668-4cb9-ae1a-c758b3e1455b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "404e4577-620d-4cde-a49b-4098faac9dc0")
 		(at 162.1611 80.0736 180)
@@ -13124,6 +13623,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.889 1.651)
@@ -13200,8 +13700,19 @@
 			(uuid "3f5b2a82-52a8-4231-a477-8bda969792fa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "41a9fadc-791c-42a9-8b8b-df778e14201d")
 		(at 119.3621 87.6936)
@@ -13253,6 +13764,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -13317,8 +13829,19 @@
 			(uuid "820f5710-fb84-4d81-b0c2-c3ddadda8e8f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "41cbb9ea-d31e-45bb-b07a-cda79935f00b")
 		(at 140.5711 99.1236)
@@ -13370,6 +13893,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.1 -5.1)
@@ -13612,8 +14136,19 @@
 			(uuid "77f8b50a-f48d-402d-aa99-54847512ed3a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "TF-115K"
+	(footprint "step800_r1:TF-115K"
 		(layer "F.Cu")
 		(uuid "41e9a4ab-f40a-4113-81df-5fb95f6a7203")
 		(at 120.2511 81.3436 180)
@@ -13666,6 +14201,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 7.375 11.9)
@@ -13974,8 +14510,19 @@
 			(uuid "b76cc31e-854b-493b-86c7-3a0aa53740d8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/XUNPU_TF-115K.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "420c9ae3-4f17-42be-a756-d7a6d8ca4ab5")
 		(at 196.4511 74.9936 -90)
@@ -14028,6 +14575,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -14117,8 +14665,19 @@
 			(uuid "e3575b37-fa70-4ec2-b097-0bfdbc636e38")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "STEP800_LOGO_L_16MM"
+	(footprint "step800_r1:STEP800_LOGO_L_16MM"
 		(layer "F.Cu")
 		(uuid "4213d2d7-fa04-42f9-b4f1-9bbd32ac4bf8")
 		(at 205.9011 130.1036 90)
@@ -14168,6 +14727,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -30827,7 +31387,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "443643e5-b361-4744-913e-36526976afff")
 		(at 155.8111 141.6686 180)
@@ -30879,6 +31439,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.2 3.4)
@@ -31096,7 +31657,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "444044df-6d6a-470e-8cc9-4b5187b27d5a")
 		(at 102.5981 109.6646 -90)
@@ -31149,6 +31710,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -31269,8 +31831,19 @@
 			(uuid "17d8896c-867a-4dba-9f5a-948e83b9eafa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "45ba7c12-9282-4b64-b7a9-5787251b84d2")
 		(at 132.9511 124.5236 90)
@@ -31323,6 +31896,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -31412,8 +31986,19 @@
 			(uuid "acf7c53f-5aee-4575-bfbc-881902f5406d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "45bec220-39a3-431d-bfe1-d9928d1dea44")
 		(at 158.3511 99.1236)
@@ -31465,6 +32050,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.1 -5.1)
@@ -31707,8 +32293,19 @@
 			(uuid "5604c071-4b87-44ce-8d92-0245c617703e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "4717da48-6032-4089-9388-21a35193d20b")
 		(at 143.1111 125.2856 -90)
@@ -31761,6 +32358,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -31850,8 +32448,19 @@
 			(uuid "afd76103-3a96-42c0-ab56-98c10d7dbce6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "47f359d3-da48-47ef-bd03-dc662ead83f3")
 		(at 138.0311 68.0086)
@@ -31903,6 +32512,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.2 -3.2)
@@ -32120,7 +32730,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "496f6e6e-e496-4a80-ac4a-996964d923bf")
 		(at 190.1011 85.1536)
@@ -32173,6 +32783,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -32293,8 +32904,19 @@
 			(uuid "72dc8ee7-130a-487e-992f-26a719028d0e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "4a99ed25-da72-4cd6-bce2-da5137731f8b")
 		(at 105.0111 71.1836 90)
@@ -32346,6 +32968,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -32410,8 +33033,19 @@
 			(uuid "06c6a4aa-7023-4527-879d-cd0b1bab412e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "STANDOFF-ELECTRICAL"
+	(footprint "step800_r1:STANDOFF-ELECTRICAL"
 		(layer "F.Cu")
 		(uuid "4cf179e7-1142-4a02-ac62-d348eba5203a")
 		(at 204.5011 141.0036)
@@ -32461,6 +33095,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P1" thru_hole circle
 			(at 0 0)
@@ -32475,7 +33110,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "4d70e0b4-5d2e-4dc3-8be3-f2f2ee2637db")
 		(at 160.8911 125.2856 -90)
@@ -32528,6 +33163,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -32617,8 +33253,19 @@
 			(uuid "6829dfe7-e4e9-40cf-89f0-f7a87dcfc14a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "4d9aeed0-f8c1-4b9b-a98d-0f151652757c")
 		(at 172.3211 88.9636 90)
@@ -32670,6 +33317,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -32734,8 +33382,19 @@
 			(uuid "6a1b774f-3e22-4f48-ad1d-e2a206be1306")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "4db496d0-2f98-4ba4-b486-9a673675a904")
 		(at 111.7421 134.4296 -90)
@@ -32788,6 +33447,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -32908,8 +33568,19 @@
 			(uuid "6a2d5885-d43d-4587-9a15-5b31f952f6a8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "4eec40ba-2081-40fa-aa0e-c3bfc9e42772")
 		(at 105.0111 68.6436 90)
@@ -32961,6 +33632,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -33025,71 +33697,19 @@
 			(uuid "33794522-af34-4161-b54f-f96765d5ec88")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "FIDUCIAL-1X2"
-		(layer "F.Cu")
-		(uuid "4fcd7124-3843-4a55-869f-b7431205117f")
-		(at 178.5011 150.0036)
-		(property "Reference" "FD1"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b703cf81-ce43-4fda-bd24-653ae826e5fd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "FIDUCIAL1X2"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7789f92c-8dfe-4f3e-98b8-9e6a1d48ef94")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1aaf07e1-a3b0-4020-b5a7-f6ddbf650c80")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a79fb1f1-4d80-4054-84a7-488e5808ab4d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "1" smd roundrect
-			(at 0 0)
-			(size 1 1)
-			(layers "F.Cu" "F.Mask")
-			(roundrect_rratio 0.5)
-			(solder_mask_margin 0)
-			(solder_paste_margin 0)
-			(thermal_bridge_angle 0)
-			(uuid "d4c4b0cf-9d33-4523-9c01-c63746e826b4")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "CTS-219-08"
+	(footprint "step800_r1:CTS-219-08"
 		(layer "F.Cu")
 		(uuid "523e4076-b0d8-41c9-9895-4094d536d098")
 		(at 119.0121 122.0546)
@@ -33142,6 +33762,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -10.795 -3.225)
@@ -34461,8 +35082,19 @@
 			(uuid "382d95f0-e5df-485f-b437-4fb7fcc9fd8e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/kangshen_DSIC08LSGET.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "528759a7-8318-4862-acfd-f2b5d2d9f72f")
 		(at 154.5411 88.9636 90)
@@ -34514,6 +35146,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -34578,6 +35211,17 @@
 			(uuid "9fae111b-0e92-4341-af8b-a5f679233636")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "dummyfp7"
 		(layer "F.Cu")
@@ -34636,7 +35280,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "53b0bc25-8cd5-4b54-95d8-f77dc722d5f0")
 		(at 190.1011 88.9636 90)
@@ -34688,6 +35332,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -34752,65 +35397,19 @@
 			(uuid "f627e36e-ac59-4b14-9a64-c03051b1370c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "dummyfp2"
-		(layer "F.Cu")
-		(uuid "55137fd7-04f6-442e-8630-da73909969c0")
-		(at 93.5011 150.0036)
-		(property "Reference" "UNK_HOLE_2"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "dc548354-2981-4cec-afdc-81fdf409edd5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "9763e95c-019c-4f7c-938a-07d7e9d05b9f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4824e9a3-8bf8-4d87-819f-58aec8ed2510")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1a89fec9-642d-4fdc-98c3-53684c730660")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 4 4)
-			(drill 4)
-			(layers "*.Cu" "*.Mask")
-			(uuid "5541ec24-6fa1-47d7-8a72-20538f1f9d7b")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "L0805"
+	(footprint "step800_r1:L0805"
 		(layer "F.Cu")
 		(uuid "556a8473-8846-493d-958a-085518410b7b")
 		(at 112.5041 87.6936 -90)
@@ -34862,6 +35461,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.651 0.889)
@@ -34938,8 +35538,19 @@
 			(uuid "f164137e-090d-4930-8b11-826f6fa96332")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "55c68a36-4101-4040-817a-a8a332949dad")
 		(at 197.7211 119.4436 -90)
@@ -34991,6 +35602,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.95 3.4)
@@ -35196,8 +35808,19 @@
 			(uuid "162a7ee9-0903-4903-8f28-99e2688fa0b3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "56252429-fe9e-474d-a014-c7a9981840ed")
 		(at 122.6641 87.6936 180)
@@ -35250,6 +35873,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -35370,8 +35994,19 @@
 			(uuid "77adc836-81e5-4fae-9cb6-65b555fdcca2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "56b3cff6-939e-48ba-a07c-66b28703870b")
 		(at 139.6821 85.7886 180)
@@ -35424,6 +36059,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -35513,8 +36149,19 @@
 			(uuid "7ebdf2a4-39c1-4b73-a2b3-e7e0246092a7")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "5784a0e7-67ed-4207-802f-7493510bf7f6")
 		(at 131.4271 81.3436 -90)
@@ -35566,6 +36213,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -35630,8 +36278,19 @@
 			(uuid "769d4ccb-b313-482b-95ee-f0c4a8f683aa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "579386b5-3e4e-4006-b1f2-8719e6f5c888")
 		(at 139.3011 118.1736)
@@ -35684,6 +36343,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -35804,8 +36464,19 @@
 			(uuid "6eec6cfc-7bc8-468b-8ecc-3eccdb605b4c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "589e4604-7279-4f6a-a327-c25461190a5a")
 		(at 172.3211 85.1536)
@@ -35858,6 +36529,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -35978,8 +36650,19 @@
 			(uuid "4c5acfb5-34b8-4703-8c97-04b6011f69e4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "59182ca7-742b-4cd7-af13-b118faa54f12")
 		(at 144.6351 130.8736 90)
@@ -36031,6 +36714,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -36095,8 +36779,19 @@
 			(uuid "5204f66a-56d7-4866-9307-84cbb3de1a4d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "59fe105b-7a77-43e1-a3a5-e7a9af783633")
 		(at 196.4511 85.1536 -90)
@@ -36149,6 +36844,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -36238,8 +36934,19 @@
 			(uuid "7c36cf82-7952-4988-9134-b620c4d8f16a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "5e0a7527-c728-4d8e-8e69-7a9584924153")
 		(at 173.5911 80.0736)
@@ -36292,6 +36999,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5 -2)
@@ -36873,8 +37581,19 @@
 			(uuid "de39355c-7eda-4861-a88b-1d57e6d2b958")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "5f36ba09-bc75-46e5-b4ae-f975cbaade60")
 		(at 116.6951 110.1726)
@@ -36927,6 +37646,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -37047,8 +37767,19 @@
 			(uuid "8390276f-eb87-470a-8d26-bdbffaf23628")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SOT223"
+	(footprint "step800_r1:SOT223"
 		(layer "F.Cu")
 		(uuid "61021de9-627f-4adb-948f-f6bd63cf180a")
 		(at 117.2031 132.1436 -90)
@@ -37101,6 +37832,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.2766 1.651)
@@ -37279,8 +38011,19 @@
 			(uuid "9a205dbe-ed61-486a-a641-7975f34daeae")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-223.step"
+			(offset
+				(xyz 0 0.0342 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "TO252"
+	(footprint "step800_r1:TO252"
 		(layer "F.Cu")
 		(uuid "636cca53-7c42-4bb8-85db-7843cc4db193")
 		(at 105.4211 134.6336)
@@ -37333,6 +38076,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.277 2.159)
@@ -37554,8 +38298,19 @@
 			(uuid "be31573f-d711-4b4e-b3cd-77fb534dd947")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-252-2.step"
+			(offset
+				(xyz 0 0.24 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "645a5207-2239-428d-8a86-8e5b0eed4056")
 		(at 149.4611 90.2336 90)
@@ -37607,6 +38362,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4 -3.2)
@@ -37812,8 +38568,19 @@
 			(uuid "31308861-9237-4042-b97c-1ada2b637515")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "64f62646-35b8-41be-bdb7-4761d6f03f50")
 		(at 173.5911 68.0086)
@@ -37865,6 +38632,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.2 -3.2)
@@ -38082,7 +38850,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "65765d73-5835-4752-9d9f-53d20714c735")
 		(at 157.0811 118.1736)
@@ -38135,6 +38903,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -38255,8 +39024,19 @@
 			(uuid "1864a8fe-ba5a-45a4-a989-3a981023379e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "671e0c0c-429b-46ac-ba68-e05e890dc364")
 		(at 179.9411 80.0736 180)
@@ -38309,6 +39089,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.889 1.651)
@@ -38385,8 +39166,19 @@
 			(uuid "bcf19da6-c112-4b7a-912b-844aa9511aaa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "STANDOFF-ELECTRICAL"
+	(footprint "step800_r1:STANDOFF-ELECTRICAL"
 		(layer "F.Cu")
 		(uuid "6a772b40-5848-41b5-bf27-530468cd8b72")
 		(at 92.5011 69.0036)
@@ -38436,6 +39228,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P1" thru_hole circle
 			(at 0 0)
@@ -38450,7 +39243,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "HR871181A"
+	(footprint "step800_r1:HR871181A"
 		(layer "F.Cu")
 		(uuid "6bbe8570-2531-46b0-b33c-0bfc848c1121")
 		(at 97.3911 81.3436 90)
@@ -38503,6 +39296,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.05 -10.85)
@@ -38718,8 +39512,19 @@
 			(uuid "ec46e907-a5cf-4326-bde8-1e015d2e1f74")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/HanRun_HR871181A.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "6c949144-da14-4c32-8b15-ea847898e001")
 		(at 144.6351 128.3336 90)
@@ -38771,6 +39576,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -38835,8 +39641,19 @@
 			(uuid "3e9a4b36-4aaa-4624-997a-1c5df5c385fd")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "6ecde1e6-eee3-4b33-8b2c-e8a27f03e937")
 		(at 205.3411 106.7436 -90)
@@ -38889,6 +39706,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -39009,8 +39827,19 @@
 			(uuid "bfb6aa56-a474-464d-b4e4-017105501b8d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "L0805"
+	(footprint "step800_r1:L0805"
 		(layer "F.Cu")
 		(uuid "6f0f6c48-1553-4ded-ad0e-2b63b6ba9114")
 		(at 126.6011 85.1536)
@@ -39062,6 +39891,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.651 -0.889)
@@ -39138,8 +39968,19 @@
 			(uuid "5b378dd2-c615-45d5-a6dd-e41e5c25bc12")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C1206"
+	(footprint "step800_r1:C1206"
 		(layer "F.Cu")
 		(uuid "6f6ae437-ca0f-471b-a305-82e39f184d74")
 		(at 112.6311 141.0336 90)
@@ -39190,6 +40031,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4638 -1.2192)
@@ -39252,8 +40094,19 @@
 			(uuid "11c09b74-0eb0-4d67-9502-f1c94f57b285")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "STANDOFF-ELECTRICAL"
+	(footprint "step800_r1:STANDOFF-ELECTRICAL"
 		(layer "F.Cu")
 		(uuid "716ab1f2-1461-42e4-a430-d33030de847d")
 		(at 204.5011 69.0036)
@@ -39303,6 +40156,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P1" thru_hole circle
 			(at 0 0)
@@ -39317,7 +40171,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "721643ba-d954-4a97-a30b-ceb20a1a32b6")
 		(at 139.3011 124.5236 180)
@@ -39370,6 +40224,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -39490,8 +40345,19 @@
 			(uuid "999ab184-3172-4c63-8699-15b0b73050df")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "72574b9f-927a-4a30-bdbc-7c4569c5c55e")
 		(at 114.7901 99.1236 90)
@@ -39544,6 +40410,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -39633,8 +40500,19 @@
 			(uuid "d9c7a374-4127-482d-92ed-e8c40818da39")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "7318dacc-d8bb-419b-ac87-97c70fbe423f")
 		(at 182.4811 83.5026)
@@ -39686,6 +40564,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -0.2)
@@ -39954,8 +40833,19 @@
 			(uuid "14e5a0ad-a6ce-4f54-9c30-345f122b8120")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "747b8f64-3c99-4683-8db8-861c4d4888e9")
 		(at 168.5111 74.9936 90)
@@ -40008,6 +40898,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -40097,8 +40988,19 @@
 			(uuid "1e88fec6-f6a2-4364-a154-661e5ada51dc")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "7531699c-7a96-461f-924e-aacc9de2e71c")
 		(at 157.0811 124.5236 180)
@@ -40151,6 +41053,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -40271,8 +41174,19 @@
 			(uuid "9414dfb8-8542-4015-b5a6-aa3fb64c8a3a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "75f0d364-2548-4d71-b8ac-aa4ab18f5d8f")
 		(at 176.1311 90.2336)
@@ -40325,6 +41239,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 -0.7)
@@ -40437,8 +41352,19 @@
 			(uuid "d8095f4d-d926-46b7-a66b-b843c0f7747a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "770bf6ab-128a-450d-8cb4-fa4fecc1ccb0")
 		(at 135.4911 119.4436 180)
@@ -40491,6 +41417,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.4 -0.7)
@@ -40603,8 +41530,19 @@
 			(uuid "3cffc3a1-dcec-4980-b0f6-a62430c8713f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "78bae28d-1e61-4e70-85d3-60ea185592c7")
 		(at 162.4151 130.8736 90)
@@ -40656,6 +41594,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -40720,8 +41659,19 @@
 			(uuid "5e0d6590-fc5f-403d-8e07-3b2dfb754ac3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "7b6ea68f-30b5-4a63-b5a6-6bf016a68ecc")
 		(at 155.8111 69.9136)
@@ -40774,6 +41724,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -8.215 -4.4)
@@ -40885,65 +41836,19 @@
 			(uuid "3c8eb002-7159-471c-82aa-8a0a0aa38b50")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "dummyfp3"
-		(layer "F.Cu")
-		(uuid "7e937845-1848-49f3-bcb8-e3886d64aff2")
-		(at 202.5011 150.0036)
-		(property "Reference" "UNK_HOLE_3"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3526f633-d894-4bed-a5a1-844f211bc162")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "04cc50ee-2c37-4ae1-bcae-b37f8e527656")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "edba4739-5b0b-4622-9886-0cd1df4dc8c2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b1790a82-5ba7-4803-a27f-9e3e4c3558ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 4 4)
-			(drill 4)
-			(layers "*.Cu" "*.Mask")
-			(uuid "2f960da8-9724-4408-8753-4262906853b8")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "7f688ebc-d68f-4625-9286-cf5f32a11891")
 		(at 153.2711 119.4436 180)
@@ -40996,6 +41901,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.4 -0.7)
@@ -41108,8 +42014,19 @@
 			(uuid "9efb2387-128d-458c-b6a0-4182bfb9de86")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "7fa562fc-87c1-4fbb-a5e3-19f8da616aae")
 		(at 180.1951 128.3336 90)
@@ -41161,6 +42078,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -41225,8 +42143,19 @@
 			(uuid "590fa67b-a9ed-486a-b307-33f2e16d34fe")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "810b3b9b-2136-4232-8798-c6802a200be5")
 		(at 138.0311 80.0736)
@@ -41279,6 +42208,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5 -2)
@@ -41860,8 +42790,19 @@
 			(uuid "30ed7158-b84b-49de-bf41-d42403b47cb3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603"
 		(layer "F.Cu")
 		(uuid "8159c5ad-f893-469b-a17c-39ac6137a4cd")
 		(at 101.8361 91.5036 180)
@@ -41913,6 +42854,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.3335 0.635)
@@ -42059,8 +43001,19 @@
 			(uuid "c2401666-7a71-43d0-b267-b4e48960531d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "81e77f14-d617-4d86-977e-3ea752d176d0")
 		(at 110.4721 99.8856 180)
@@ -42113,6 +43066,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -42233,8 +43187,19 @@
 			(uuid "addb2d8e-40dd-4aa4-9871-07ae89737080")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C1206"
+	(footprint "step800_r1:C1206"
 		(layer "F.Cu")
 		(uuid "82285c99-7a61-4868-ac77-83910d5bd314")
 		(at 128.1251 141.0336 90)
@@ -42286,6 +43251,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4638 -1.2192)
@@ -42348,8 +43314,19 @@
 			(uuid "594f7b71-6603-4be7-90ac-537df569c61e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "83a69102-33fc-4038-bbfc-08f58d93338f")
 		(at 178.6711 85.1536 -90)
@@ -42402,6 +43379,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -42491,8 +43469,19 @@
 			(uuid "aa2206aa-39bb-45eb-a40b-a1c161fca9c5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "85808e5c-d5e9-4e31-8ef1-7d4739afb15b")
 		(at 171.0511 110.5536 180)
@@ -42544,6 +43533,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.1 3.5)
@@ -42786,8 +43776,19 @@
 			(uuid "db91f092-a209-4568-974d-75fd44d6c39a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "86844832-91d0-4abf-8ec8-efe27d58b0b8")
 		(at 132.9511 74.9936 90)
@@ -42840,6 +43841,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -42929,8 +43931,19 @@
 			(uuid "2c66a7d8-8486-4f69-ab22-81989c7bdc2c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "86ad3bd5-13ae-42bf-a299-8c72e541a8dd")
 		(at 193.9111 99.1236)
@@ -42982,6 +43995,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.1 -5.1)
@@ -43224,8 +44238,19 @@
 			(uuid "2e69a1f3-bd92-4f8d-be9f-d17e531dfef1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "885a2fd1-fa21-4b4a-97dc-cfcce4a7fb6b")
 		(at 157.4621 85.7886 180)
@@ -43278,6 +44303,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -43367,8 +44393,19 @@
 			(uuid "75479f86-a22e-4497-a356-2af6c4e6d594")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "8c0949cc-51e0-41a5-80f0-848822865ddb")
 		(at 191.3711 80.0736)
@@ -43421,6 +44458,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5 -2)
@@ -44002,8 +45040,19 @@
 			(uuid "827549a4-081c-4bf3-a42e-5094c9718008")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "8c2ec342-ae28-4e20-888a-70c550a61db4")
 		(at 197.7211 80.0736 180)
@@ -44056,6 +45105,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.889 1.651)
@@ -44132,8 +45182,19 @@
 			(uuid "fd70d332-fb8b-4e92-8032-d96b57362567")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "8c973a53-1970-4590-963f-ad718fd77032")
 		(at 173.5911 139.7636 180)
@@ -44186,6 +45247,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.215 2.8)
@@ -44297,8 +45359,19 @@
 			(uuid "a6d1ef59-cb66-4629-9d65-73cefdad68ee")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "8cf039e0-3df2-4c1e-b698-dc603d2319d1")
 		(at 197.9751 130.8736 90)
@@ -44350,6 +45423,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -44414,8 +45488,19 @@
 			(uuid "913a2946-4cfb-45f4-b38d-3dcb684837b9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "8dc7197f-50ac-4247-8968-4be51d268926")
 		(at 162.4151 128.3336 90)
@@ -44467,6 +45552,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -44531,8 +45617,19 @@
 			(uuid "d6ff4d8a-a3da-4fc9-8712-64fc01b2507f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C1206"
+	(footprint "step800_r1:C1206"
 		(layer "F.Cu")
 		(uuid "8f08db65-0178-4124-a87c-b5a645a20e5b")
 		(at 126.6011 88.9636 90)
@@ -44584,6 +45681,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4638 -1.2192)
@@ -44646,8 +45744,19 @@
 			(uuid "a99427bf-143d-4ceb-a08c-eea1d64e100a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "8fd3d181-26ad-4522-9290-756870637527")
 		(at 140.5711 92.9006 -90)
@@ -44700,6 +45809,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -44789,8 +45899,19 @@
 			(uuid "f7ffce4e-4398-4a99-8ef9-f65dfba7aaee")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "8ffadfc6-469b-44a2-a326-0178a5924f02")
 		(at 140.5711 90.2336)
@@ -44843,6 +45964,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 -0.7)
@@ -44955,8 +46077,19 @@
 			(uuid "83be3150-449c-414b-8be1-c31c43bedf74")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "90ad3d63-ab29-4f9e-bd94-c824a3caf9ee")
 		(at 175.2421 85.7886 180)
@@ -45009,6 +46142,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -45098,8 +46232,19 @@
 			(uuid "1e78b7a4-b915-4097-b7fb-a2489ef37748")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "923c51f4-9f7f-4efb-9444-17b34511a330")
 		(at 136.7611 85.1536)
@@ -45152,6 +46297,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -45272,8 +46418,19 @@
 			(uuid "f5996a73-70f1-4574-9802-9fcb259222a3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "92761b6d-4962-42a3-9a25-06a5d2f91b23")
 		(at 184.7671 78.8036 -90)
@@ -45325,6 +46482,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -45389,8 +46547,19 @@
 			(uuid "a523b9f5-671d-44aa-bbde-251dfadc3871")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "927a8671-810f-40e4-880c-875fb859bffc")
 		(at 190.1011 91.5036 180)
@@ -45443,6 +46612,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -45563,8 +46733,19 @@
 			(uuid "7bc82258-3c38-4b92-bbb0-673d6dc40bc4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SOT23-3"
+	(footprint "step800_r1:SOT23-3"
 		(layer "F.Cu")
 		(uuid "92f9d7be-553d-4219-88e0-df7b9fbd8720")
 		(at 158.3511 90.2336)
@@ -45617,6 +46798,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 -0.7)
@@ -45729,8 +46911,19 @@
 			(uuid "c0a934bf-0967-45d5-b4a4-dafb4d3e527f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0.0125 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "964b049e-1ee9-46a9-a833-b5ef391af22a")
 		(at 186.2911 74.9936 90)
@@ -45783,6 +46976,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -45872,8 +47066,19 @@
 			(uuid "ce34b5c7-e027-4c67-87c6-03c0b9199dcc")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "9a469ab7-040f-41f9-b47f-9b4b34c2c7b1")
 		(at 132.9511 84.3916 90)
@@ -45926,6 +47131,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -46015,8 +47221,19 @@
 			(uuid "637b8f2d-b068-4a5c-b22e-176b6617f93b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "9c6dd42b-af37-4737-aeae-d720e38050b8")
 		(at 188.8311 116.7766 90)
@@ -46069,6 +47286,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -46158,8 +47376,19 @@
 			(uuid "4431b5a5-e350-44f8-954e-0a58a450f9e5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "9c9ec567-0490-49ca-a62e-58ef9db007aa")
 		(at 160.8911 85.1536 -90)
@@ -46212,6 +47441,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -46301,8 +47531,19 @@
 			(uuid "ea439392-6893-4fd1-9b13-3270aecc22f3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "9fe9009c-e0e9-43b5-855a-37f3d635bdfa")
 		(at 108.4401 114.3636)
@@ -46355,6 +47596,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -46475,8 +47717,19 @@
 			(uuid "18b8fdf3-96fd-4994-84a6-ebf689a5e303")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "a09ea9af-7f94-45d4-8c83-7fbf92d8c4d4")
 		(at 99.2961 100.0126 -90)
@@ -46528,6 +47781,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -46592,8 +47846,19 @@
 			(uuid "ada61df7-9c9d-4fae-89cb-fcaf59629768")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "a4034a4e-723d-4478-a22b-900b50bd416c")
 		(at 178.6711 125.2856 -90)
@@ -46646,6 +47911,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -46735,71 +48001,19 @@
 			(uuid "697789e7-3b83-4db9-ab7e-1ffaf12caba5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "FIDUCIAL-1X2"
-		(layer "F.Cu")
-		(uuid "a49aab67-4195-40ae-b9c3-a471303aa9e9")
-		(at 195.5011 60.0036)
-		(property "Reference" "FD3"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d08750cb-ed74-4e4f-ae2f-48f736fcc57a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "FIDUCIAL1X2"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b281b175-ccdc-4e7d-9d71-6cd8cb7f0e18")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e109d5fa-fa3d-4a01-9aa2-8ffe743b6df0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "33192733-3657-4577-8af1-ebee1958dca3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "1" smd roundrect
-			(at 0 0)
-			(size 1 1)
-			(layers "F.Cu" "F.Mask")
-			(roundrect_rratio 0.5)
-			(solder_mask_margin 0)
-			(solder_paste_margin 0)
-			(thermal_bridge_angle 0)
-			(uuid "a4ddb782-1ffc-4b91-b57d-88c89da844a6")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "a559e05a-5b6c-42de-ae63-bcf3b12fd1c5")
 		(at 178.6711 134.6836 -90)
@@ -46852,6 +48066,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -46941,8 +48156,19 @@
 			(uuid "accf5fd1-e3e4-4891-a436-c5a01c323bf9")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "a81c79b1-c624-4d52-9a4a-acf7ffeb3947")
 		(at 166.9871 78.8036 -90)
@@ -46994,6 +48220,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -47058,8 +48285,19 @@
 			(uuid "cdb2516e-ab68-47b3-af9c-32f867d9cf50")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "a8f557a0-0138-4405-9eba-c08034d0574a")
 		(at 120.8861 87.6936 180)
@@ -47112,6 +48350,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -47232,8 +48471,19 @@
 			(uuid "a82e1161-befa-4659-93fe-d7aeac9fe1b4")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SOT23-6L"
+	(footprint "step800_r1:SOT23-6L"
 		(layer "F.Cu")
 		(uuid "a90bbd00-ea82-46cf-95b5-141d1f961ef5")
 		(at 99.6611 103.3936 90)
@@ -47285,6 +48535,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.422 -0.3337)
@@ -47490,8 +48741,19 @@
 			(uuid "fd709502-f98f-4741-83ce-4fa06df4777a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "SOD-323"
+	(footprint "step800_r1:SOD-323"
 		(layer "F.Cu")
 		(uuid "ab2b982a-e04e-4b26-88e0-80ed1b74d1f9")
 		(at 99.9311 141.6686 180)
@@ -47544,6 +48806,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.9 0.625)
@@ -47596,8 +48859,19 @@
 			(uuid "731b8577-0633-4a07-9b8a-ed01e92ac2da")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "abab5cac-c342-4012-a411-4c584d7e3f67")
 		(at 202.1661 107.1246 180)
@@ -47649,6 +48923,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -47713,8 +48988,19 @@
 			(uuid "a462167f-0171-4ae4-a237-d21c5bbd4a11")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "ac66707c-8bb8-4a2a-82d8-13563a7ab3e5")
 		(at 174.8611 124.5236 180)
@@ -47767,6 +49053,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -47887,8 +49174,19 @@
 			(uuid "61353e40-1165-4a5f-b7d6-2c61b8e80506")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "TQFP48-LONG"
+	(footprint "step800_r1:TQFP48-LONG"
 		(layer "F.Cu")
 		(uuid "ad48f71d-dda0-443b-9158-3c252da1db04")
 		(at 121.5211 95.3136 -90)
@@ -47940,6 +49238,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3.627 3.627)
@@ -49112,8 +50411,19 @@
 			(uuid "f182efe2-aced-4802-b478-f652782d726c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-48_7x7mm_P0.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "ad7a4db6-8c23-4612-b82e-da436cd83bc7")
 		(at 110.3451 73.7236 180)
@@ -49165,6 +50475,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 -0.2)
@@ -49433,8 +50744,19 @@
 			(uuid "4bca7f8b-5d13-43fd-a42e-aab808a01c02")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603"
 		(layer "F.Cu")
 		(uuid "ae43c4dd-9290-4768-99be-7dd1a40d45d9")
 		(at 91.6761 91.5036 180)
@@ -49486,6 +50808,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.3335 0.635)
@@ -49632,8 +50955,19 @@
 			(uuid "c4a47dcd-9d00-47b3-a9f8-fc84a987a359")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "b152f2e3-e3c2-431d-8526-d58ba487df5d")
 		(at 139.3011 120.7136 -90)
@@ -49685,6 +51019,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -49749,8 +51084,19 @@
 			(uuid "f1c85c11-a116-4d25-81eb-7dfc78b10ac5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "b1d8cf48-5830-4c39-a07d-56c4881c0134")
 		(at 155.8111 129.6036 180)
@@ -49803,6 +51149,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5 -2)
@@ -50384,8 +51731,19 @@
 			(uuid "1a03cd7d-3942-45be-ab37-de71ac971e68")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "TSSOP16"
+	(footprint "step800_r1:TSSOP16_SparkFun-IC-Logic"
 		(layer "F.Cu")
 		(uuid "b515b632-f17f-4405-8439-5a268c592ea3")
 		(at 203.8661 101.0036 180)
@@ -50438,6 +51796,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.1 2.4)
@@ -51109,8 +52468,19 @@
 			(uuid "a53d1dd6-bdbc-4a18-b06f-564e4b19f73f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step"
+			(offset
+				(xyz 0.05 0.1 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "b5a26dd7-bb4a-4234-856f-adbbf062e265")
 		(at 149.2071 78.8036 -90)
@@ -51162,6 +52532,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -51226,8 +52597,19 @@
 			(uuid "31982ba8-ee5f-43d9-84a5-3199e9213249")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "PONOOR_LOGO_6MM"
+	(footprint "step800_r1:PONOOR_LOGO_6MM"
 		(layer "F.Cu")
 		(uuid "b7ed579a-140d-4335-81ae-7aa08a079980")
 		(at 204.5011 134.0036 90)
@@ -51278,6 +52660,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -78785,7 +80168,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "b865ab30-3602-451f-8b7b-438214c0781c")
 		(at 176.1311 92.9006 -90)
@@ -78838,6 +80221,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -78927,8 +80311,19 @@
 			(uuid "93cb8c0a-8fa6-48ef-a10d-e67b69d22e5c")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "bc67e337-3d0d-48e6-a7cc-89e7e296a654")
 		(at 153.2711 110.5536 180)
@@ -78980,6 +80375,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.1 3.5)
@@ -79222,8 +80618,19 @@
 			(uuid "820d2ec2-3df4-4d70-af9c-47b3dc764ca1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "TQFP-48"
+	(footprint "step800_r1:TQFP-48"
 		(layer "F.Cu")
 		(uuid "bcfe8666-bfca-408d-9efa-01f05c0a44e3")
 		(at 108.8211 106.7436 180)
@@ -79276,6 +80683,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.627 3.627)
@@ -80455,8 +81863,19 @@
 			(uuid "3248961a-2749-48cb-a4f0-71e6c8276bd2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/TQFP-48_7x7mm_P0.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "bea1d1e6-7f92-415b-8aad-cadeae5b1897")
 		(at 176.1311 99.1236)
@@ -80508,6 +81927,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.1 -5.1)
@@ -80750,8 +82170,19 @@
 			(uuid "97cad606-1f5d-4613-baa6-e0d1dc39f2fb")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "bec3abd2-e1d5-42c0-b97f-aefc0a0c4e20")
 		(at 179.9411 119.4436 -90)
@@ -80803,6 +82234,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.95 3.4)
@@ -81008,8 +82440,19 @@
 			(uuid "887f9aab-3dc9-4384-a75c-39ff03df9a60")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "bf6db34f-d01a-4ba6-a44e-b9b317be52d1")
 		(at 154.5411 91.5036 180)
@@ -81062,6 +82505,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -81182,8 +82626,19 @@
 			(uuid "e81e8f45-dba2-4c64-9b39-3108b167af31")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "bfa05750-1c62-48ee-9f1e-32fd547cbd72")
 		(at 110.3451 79.3116 180)
@@ -81236,6 +82691,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -81325,8 +82781,19 @@
 			(uuid "c94eb5d1-1479-4750-844f-deea1ebd190a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "POWERJACK_SLOT"
+	(footprint "step800_r1:POWERJACK_SLOT"
 		(layer "F.Cu")
 		(uuid "bfef77a3-761b-4c24-b71e-dc40c32c157d")
 		(at 86.5011 114.0036)
@@ -81379,6 +82846,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.3 -4.5)
@@ -82285,8 +83753,19 @@
 			(uuid "645811bd-ca2a-47c8-b801-e97f6c77b584")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/XKB_DC-005-5A-2.0.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "c0726239-b4a5-4f8d-ba67-73478feac116")
 		(at 114.5361 97.3456 -90)
@@ -82339,6 +83818,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -82459,8 +83939,19 @@
 			(uuid "5afeac75-4625-4cb9-a418-a5468ce6c9d1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "c0a453e3-b6a9-4fd2-90dd-64c812f526bc")
 		(at 173.5911 69.9136)
@@ -82513,6 +84004,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -8.215 -4.4)
@@ -82624,8 +84116,19 @@
 			(uuid "165d0f8f-f006-465b-a246-23bee9ae1c76")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "c1501beb-51b8-483a-a039-6667e2954112")
 		(at 99.9311 139.1286 90)
@@ -82677,6 +84180,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -82741,8 +84245,19 @@
 			(uuid "7dc0bd14-6857-4bf3-9cf7-1475c98184d8")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "c33fc089-ff0d-4e68-aecb-70095b083522")
 		(at 114.6631 94.0436 -90)
@@ -82795,6 +84310,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -82915,8 +84431,19 @@
 			(uuid "996e2ec1-fdde-4c23-aa64-831de1289312")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "c3454a37-7f79-4fdd-9eb2-98f4efee50ac")
 		(at 121.6481 105.4736 -90)
@@ -82968,6 +84495,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -83032,8 +84560,19 @@
 			(uuid "ce6179da-9a70-4791-9510-6b5fec908b40")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "c40ee2a1-da62-43bd-a226-1eb1c8ee66ad")
 		(at 186.2911 84.3916 90)
@@ -83086,6 +84625,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -83175,8 +84715,19 @@
 			(uuid "d1441820-4fd9-4e94-ade8-cd99e32f284a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "SG5032"
+	(footprint "step800_r1:SG5032"
 		(layer "F.Cu")
 		(uuid "c53a93e4-1ae4-4eb2-9c28-2ea067c0357b")
 		(at 129.1411 100.3936 90)
@@ -83229,6 +84780,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.6 -2.5)
@@ -83452,8 +85004,19 @@
 			(uuid "7085583e-5c20-428e-8b61-3e620883e20a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_SMD_EuroQuartz_XO53-4Pin_5.0x3.2mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "c9f466c4-2c8e-4d58-a8a7-853db2d51150")
 		(at 197.9751 128.3336 90)
@@ -83505,6 +85068,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.46 -0.17)
@@ -83569,8 +85133,19 @@
 			(uuid "b45235ca-66b7-4ca1-837f-11f09fd1afe1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "cb6b0fc0-56c1-4511-ab61-945c4520d76f")
 		(at 196.4511 134.6836 -90)
@@ -83623,6 +85198,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -83712,8 +85288,19 @@
 			(uuid "726b6619-d6b6-4c5c-afa1-d32dc9e0b251")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "ce1e9d3d-283d-48b2-a3e2-ce2c698d3041")
 		(at 154.5411 85.1536)
@@ -83766,6 +85353,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.3945 0.712)
@@ -83886,8 +85474,19 @@
 			(uuid "16b7f1f8-2e54-46ee-a61e-4649dc51ad57")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "USB-C_USB2.0-TYPE-C"
+	(footprint "step800_r1:USB-C_USB2.0-TYPE-C"
 		(layer "F.Cu")
 		(uuid "ce9d50cc-4b67-4d6a-9eb6-8567af746eb7")
 		(at 95.5011 102.0036)
@@ -83938,6 +85537,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.3 -4.47)
@@ -84617,8 +86217,19 @@
 			(uuid "01e68dd1-02bd-485e-9b3d-2f098c10c2c9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/XKB_U262-161N-4BVC11.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603"
 		(layer "F.Cu")
 		(uuid "ceeb49cc-331e-44d2-becd-cba572985b52")
 		(at 106.9161 91.5036 180)
@@ -84670,6 +86281,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.3335 0.635)
@@ -84816,8 +86428,19 @@
 			(uuid "34ed1fd7-9e19-4f31-80ef-2c0afb145960")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C1206"
+	(footprint "step800_r1:C1206"
 		(layer "F.Cu")
 		(uuid "d02ef38a-e9c3-40f4-84d9-18a3f6b896e0")
 		(at 115.4251 87.6936 90)
@@ -84869,6 +86492,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4638 -1.2192)
@@ -84931,65 +86555,19 @@
 			(uuid "2928d164-315c-4aca-8bb9-199dd77b1ce1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "dummyfp5"
-		(layer "F.Cu")
-		(uuid "d0584379-bc19-41cd-abfb-6c4ed30eb6cb")
-		(at 202.0011 150.0036)
-		(property "Reference" "UNK_HOLE_5"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7c1df111-0a6b-4ab0-bf30-d985251ba454")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "800c9653-b1e5-4518-9c15-44099476b25b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6dc61502-c81d-4f87-9718-25e9293bfc4e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c4fb8ea1-84bf-4d35-a66f-72e8ed949889")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 4 4)
-			(drill 4)
-			(layers "*.Cu" "*.Mask")
-			(uuid "0b7b877a-fb9d-4493-a96c-4ee309fca93c")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "d0aff64a-a629-443e-8b80-2ece71d5b997")
 		(at 160.8911 134.6836 -90)
@@ -85042,6 +86620,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -85131,8 +86710,19 @@
 			(uuid "574c63f2-ddf7-4096-a4d3-d28810ba8dbb")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "d2134e9c-d44f-4ee9-a25c-3aac4fce605a")
 		(at 191.3711 141.6686 180)
@@ -85184,6 +86774,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.2 3.4)
@@ -85401,7 +86992,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "d2236ee6-2dd2-4085-8360-ae5904b31b6c")
 		(at 136.7611 88.9636 90)
@@ -85453,6 +87044,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -85517,8 +87109,19 @@
 			(uuid "91dab97b-19c7-414e-a038-3f3d7027cd64")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "d414f541-2132-4a78-9495-b385aaaba775")
 		(at 196.4511 125.2856 -90)
@@ -85571,6 +87174,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -85660,8 +87264,19 @@
 			(uuid "ac28c6a7-cfcc-4b19-95c5-a28a0ee97e68")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "d6b3950d-2180-4863-ab35-add1509465fc")
 		(at 136.3801 123.8886)
@@ -85714,6 +87329,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -85803,8 +87419,19 @@
 			(uuid "48be7942-d092-4c42-8126-a98dad64d41f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "d71b9b03-51bd-4b8d-9c02-57dc1c7eef02")
 		(at 99.5011 107.0036 90)
@@ -85856,6 +87483,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -85920,8 +87548,19 @@
 			(uuid "484fdc96-c13a-4027-a9c8-5e0ffccee7e0")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "d7d01c8a-afb5-4368-bf2b-53eb24711166")
 		(at 138.0311 141.6686 180)
@@ -85973,6 +87612,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.2 3.4)
@@ -86190,7 +87830,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "d88cc996-2243-42a6-ba28-7ca6438c5f00")
 		(at 186.2911 134.6836 90)
@@ -86243,6 +87883,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -86332,8 +87973,19 @@
 			(uuid "46a89680-b289-4cf6-a495-56c1c2f1b142")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "dbd8931b-d921-4178-b9de-e6c35a758958")
 		(at 150.7311 124.5236 90)
@@ -86386,6 +88038,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -86475,8 +88128,19 @@
 			(uuid "08adffa4-f3a1-4ca9-aa4c-830c4a45253b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "dcbc8b3f-6a68-4499-b898-03d4cae6bedb")
 		(at 114.7901 114.8716)
@@ -86528,6 +88192,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -0.2)
@@ -86796,8 +88461,19 @@
 			(uuid "18d58320-69d0-4052-b16b-f143a9e3790e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "de3d0d53-2237-46d0-9e03-46ce7127c4da")
 		(at 173.5911 141.6686 180)
@@ -86849,6 +88525,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 6.2 3.4)
@@ -87066,7 +88743,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "HTSSOP28_VIA"
+	(footprint "step800_r1:HTSSOP28_VIA"
 		(layer "F.Cu")
 		(uuid "de7be910-0347-48b3-8bf6-c1b505c3679a")
 		(at 173.5911 129.6036 180)
@@ -87119,6 +88796,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5 -2)
@@ -87700,8 +89378,19 @@
 			(uuid "bb301bd9-954d-4acb-abfd-ffe529cc2533")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP3.4x9.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "NICHICON_D10"
+	(footprint "step800_r1:NICHICON_D10"
 		(layer "F.Cu")
 		(uuid "df166df3-3c3a-42a7-809d-29ff69ecf559")
 		(at 135.4911 110.5536 180)
@@ -87753,6 +89442,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.1 3.5)
@@ -87995,8 +89685,19 @@
 			(uuid "65370b52-2129-4c33-905c-1f47a909e772")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_10x10.5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "e21cf62b-dc3f-4fe7-ab5b-490786364718")
 		(at 150.7311 74.9936 90)
@@ -88049,6 +89750,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -88138,8 +89840,19 @@
 			(uuid "1d38cad0-7b16-49d0-b785-7b9a76766ed1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "20021121-00010C4LF"
+	(footprint "step800_r1:20021121-00010C4LF"
 		(layer "F.Cu")
 		(uuid "e2681bd8-92d7-49e9-8543-9761d02c2ed0")
 		(at 122.7911 109.9186 180)
@@ -88192,6 +89905,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.81 1.7018)
@@ -88381,8 +90095,19 @@
 			(uuid "87f59a21-16f8-4f6f-afdc-4f1cff957904")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "e3c2668a-b2e4-4819-9bd5-40c2df083058")
 		(at 168.5111 124.5236 90)
@@ -88435,6 +90160,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -88524,8 +90250,19 @@
 			(uuid "98345df0-fbdc-47c5-8c0e-357443ef521d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "e4032157-03db-4490-bcfb-6c4d03b5fc28")
 		(at 157.0811 120.7136 -90)
@@ -88577,6 +90314,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -88641,8 +90379,19 @@
 			(uuid "222a40c1-7a63-4fbb-aaa8-08169477a8da")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "e45d9c67-cb96-4395-a3ff-5a94554aa1d1")
 		(at 124.0611 114.8716)
@@ -88694,6 +90443,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -0.2)
@@ -88962,8 +90712,19 @@
 			(uuid "25a83c4a-400d-46d5-879f-738e20c6f27d")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "e51d61ec-cf94-45f3-b134-1fa378a8ca4d")
 		(at 167.2411 90.2336 90)
@@ -89015,6 +90776,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.4 -3.2)
@@ -89220,8 +90982,19 @@
 			(uuid "6ad00004-3c74-4c7d-a0d5-c33ed741c3c2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "STANDOFF-ELECTRICAL"
+	(footprint "step800_r1:STANDOFF-ELECTRICAL"
 		(layer "F.Cu")
 		(uuid "e664cc23-6ee5-4367-aed6-a6eb03824e38")
 		(at 92.5011 141.0036)
@@ -89271,6 +91044,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P1" thru_hole circle
 			(at 0 0)
@@ -89285,7 +91059,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "e7c8e131-50c0-4295-a35f-7d19ed1aaa0d")
 		(at 114.7901 100.9016 90)
@@ -89337,6 +91111,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -89401,8 +91176,19 @@
 			(uuid "f9ce7025-2953-454e-97c5-7d37ce616ac2")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "e816d1b9-96b4-4253-9850-627375bf4f3f")
 		(at 184.7671 81.3436 -90)
@@ -89454,6 +91240,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -89518,8 +91305,19 @@
 			(uuid "6a224246-025d-4daf-8a9f-10524c0983eb")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603"
 		(layer "F.Cu")
 		(uuid "e96b0b6f-9d10-423e-b144-1da5a9531111")
 		(at 96.7561 91.5036 180)
@@ -89571,6 +91369,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.3335 0.635)
@@ -89717,8 +91516,19 @@
 			(uuid "1e102d42-2488-40e2-bcc9-bbd4af907fe3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "eaf2dfbe-cc53-4731-8c36-23c43c86bc5f")
 		(at 116.4411 106.7436 90)
@@ -89771,6 +91581,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.2675 -0.839)
@@ -89891,65 +91702,19 @@
 			(uuid "0258db5a-d034-499b-a516-c4ff913415d6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "dummyfp6"
-		(layer "F.Cu")
-		(uuid "eb564894-ff90-4a17-aff2-c7274fccaff5")
-		(at 118.5011 150.0036)
-		(property "Reference" "UNK_HOLE_6"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ceb2b894-139e-42b0-bb77-5fff8028200a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "031fedb4-2786-48a2-9a8a-981497f6b539")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "50e28d14-5e8a-4024-be04-b0c17ca3c748")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "561b01cc-94e7-494e-ac8f-07e492e447cd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(duplicate_pad_numbers_are_jumpers no)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 2.05 2.05)
-			(drill 2.05)
-			(layers "*.Cu" "*.Mask")
-			(uuid "fde7538f-5e29-49d6-a396-1a04120c84b2")
-		)
-		(embedded_fonts no)
-	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "ed73c912-d902-4ef5-b327-ca9f121e01f1")
 		(at 102.5911 111.2876 90)
@@ -90002,6 +91767,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.2675 -0.839)
@@ -90122,8 +91888,19 @@
 			(uuid "cd071579-4946-4f67-8070-d8558f38fe49")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "ede03133-007e-4898-ab40-7cf1ce0f2b4a")
 		(at 144.3811 80.0736 180)
@@ -90176,6 +91953,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.889 1.651)
@@ -90252,8 +92030,19 @@
 			(uuid "f862852a-b5e6-4283-81fb-65402d5f9a21")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "eec6cbc0-3123-4dd8-86fb-1c5a64f12765")
 		(at 114.5361 82.9946 -90)
@@ -90305,6 +92094,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -0.2)
@@ -90573,8 +92363,19 @@
 			(uuid "f8318710-1127-4b4e-84b3-127859a787b6")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "ef1836b1-c270-4154-9f02-1dc77de9e4c3")
 		(at 193.0221 85.7886 180)
@@ -90627,6 +92428,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 1.397)
@@ -90716,8 +92518,19 @@
 			(uuid "859e2579-4fa9-4bc2-956c-e7c38b047b25")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "ef589960-50db-4fb7-b991-b125a6d76a4b")
 		(at 154.1601 123.8886)
@@ -90770,6 +92583,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 -1.397)
@@ -90859,8 +92673,19 @@
 			(uuid "09da3b1d-5b53-4b9a-a46b-0fa74e864789")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "f238c129-818e-458d-b714-7962706e3e7c")
 		(at 150.7311 134.6836 90)
@@ -90913,6 +92738,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -91002,8 +92828,19 @@
 			(uuid "d85178e0-2f32-4ea0-871b-d59a671c3563")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "f260e3ec-e6af-4466-aad2-040e53bcd63d")
 		(at 171.0511 116.7766 90)
@@ -91056,6 +92893,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -91145,8 +92983,19 @@
 			(uuid "727d202a-5cb7-49cf-8344-e3d0f8a8cbe5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "f275825a-44fd-4d4b-88d0-8fac4bccce49")
 		(at 174.8611 120.7136 -90)
@@ -91198,6 +93047,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -91262,8 +93112,19 @@
 			(uuid "3d4d2656-ee0a-4432-b544-fd83bf588984")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B4B-XASK-1"
+	(footprint "step800_r1:B4B-XASK-1"
 		(layer "F.Cu")
 		(uuid "f2f36299-8da1-4421-a1d1-363c56811e46")
 		(at 191.3711 68.0086)
@@ -91315,6 +93176,7 @@
 				)
 			)
 		)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.2 -3.2)
@@ -91532,7 +93394,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "f375e3bf-4d77-4129-884a-7dddd84157d2")
 		(at 172.3211 91.5036 180)
@@ -91585,6 +93447,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.3945 -0.712)
@@ -91705,8 +93568,19 @@
 			(uuid "a35445f5-6d49-4199-9539-5bd141b68d37")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "F.Cu")
 		(uuid "f3e33313-b6d7-412f-aff1-e6f8341fa0ce")
 		(at 192.6411 120.7136 -90)
@@ -91758,6 +93632,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -91822,8 +93697,19 @@
 			(uuid "fd9e7400-e98f-4dff-9153-8b99d479007a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "f3e74003-e517-4213-aef3-6ab9dbe13386")
 		(at 185.0211 129.6036)
@@ -91876,6 +93762,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.889 -1.651)
@@ -91952,8 +93839,19 @@
 			(uuid "646ea13f-b704-4642-8a30-11bb98ad2804")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "CAY16_LONG_W"
+	(footprint "step800_r1:CAY16_LONG_W"
 		(layer "F.Cu")
 		(uuid "f4863063-d912-495f-87bc-a5befc4a693e")
 		(at 146.9211 83.5026)
@@ -92005,6 +93903,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.6 -0.2)
@@ -92273,8 +94172,19 @@
 			(uuid "c7f033d1-a993-4257-9495-1caf9d66d400")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Array_Convex_4x0603.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 270)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "f4b5205f-51d2-410b-842c-cab30a4fed51")
 		(at 135.4911 116.7766 90)
@@ -92327,6 +94237,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -92416,8 +94327,19 @@
 			(uuid "1367e1c2-1b7f-48fa-a5a5-47e93774f64a")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "B3B-XASK-1"
+	(footprint "step800_r1:B3B-XASK-1"
 		(layer "F.Cu")
 		(uuid "f50624b0-71c1-4606-a3e1-ad7c819fbb9e")
 		(at 144.3811 119.4436 -90)
@@ -92469,6 +94391,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 4.95 3.4)
@@ -92674,8 +94597,19 @@
 			(uuid "1c6b69c2-f74b-45b1-bc86-3eabbf55cbfe")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/JST_B03B-XASK-1.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "C0402"
+	(footprint "step800_r1:C0402"
 		(layer "F.Cu")
 		(uuid "f5b0a9d8-c7bc-4864-b91b-295bbbb4cb79")
 		(at 109.8371 76.6446 -90)
@@ -92728,6 +94662,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.2675 0.839)
@@ -92848,8 +94783,19 @@
 			(uuid "8cc6b46d-76b6-42b7-9002-edd4df3cd3c7")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "f67e5c47-a74e-4ac9-9b9c-294b592b345d")
 		(at 153.2711 116.7766 90)
@@ -92902,6 +94848,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -92991,8 +94938,19 @@
 			(uuid "7585f09b-d25e-40ca-8800-a2566742f207")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0603"
+	(footprint "step800_r1:C0603"
 		(layer "F.Cu")
 		(uuid "f7820f3a-199c-4387-8d79-398a4c776a79")
 		(at 114.2821 95.5676 90)
@@ -93045,6 +95003,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -93134,8 +95093,19 @@
 			(uuid "759d3f55-cdad-48e6-a630-5317bff73caa")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "C0805"
+	(footprint "step800_r1:C0805"
 		(layer "F.Cu")
 		(uuid "f7dd9c93-5916-44d7-a75b-9128f4c49e72")
 		(at 111.9961 131.0006)
@@ -93188,6 +95158,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.889 -1.651)
@@ -93264,8 +95235,19 @@
 			(uuid "5cd36cd4-7b15-4880-938d-c01dfbfac031")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "691321300004"
+	(footprint "step800_r1:691321300004"
 		(layer "F.Cu")
 		(uuid "fbdeca77-8ccd-496f-8630-b8db957ea196")
 		(at 191.3711 139.7636 180)
@@ -93318,6 +95300,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 8.215 2.8)
@@ -93429,8 +95412,19 @@
 			(uuid "491af7fb-1101-40ac-ab4a-d9cde66967c8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/step800_r1.3dshapes/Kangnex_WJ15EDGVC-3.81-4P.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
-	(footprint "LED-0603"
+	(footprint "step800_r1:LED-0603_SparkFun-LED"
 		(layer "F.Cu")
 		(uuid "ff95e8b4-0469-4663-83bb-91d5ad36094a")
 		(at 131.4271 78.8036 -90)
@@ -93482,6 +95476,7 @@
 				)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.0254 -0.1546)
@@ -93546,8 +95541,19 @@
 			(uuid "d8da6324-962b-48c7-8470-b1321dad2d13")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "09a43e63-379c-43ee-ab49-0e99e74cb3e2")
 		(at 118.9811 108.0136 -90)
@@ -93600,6 +95606,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 270)
@@ -93614,7 +95621,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "1b3d3f40-8a94-41d4-910e-b7a7e9d9d79b")
 		(at 127.8711 72.4536 180)
@@ -93667,6 +95674,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -93681,7 +95689,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "1f326a44-acf3-4470-afa7-33a9d5088cd7")
 		(at 115.1711 119.4436 -90)
@@ -93736,6 +95744,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -93749,7 +95758,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "22b87748-8743-46d6-8fd4-73888911256f")
 		(at 152.0011 90.2336 180)
@@ -93802,6 +95811,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -93816,7 +95826,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "235b8341-bf21-4e12-ab3a-b5b98c1cecf6")
 		(at 124.0611 108.0136 -90)
@@ -93869,6 +95879,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 270)
@@ -93883,7 +95894,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "2391ac4d-0406-4cd0-bca2-a64bb01b33d1")
 		(at 178.6711 135.9536 180)
@@ -93936,6 +95947,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -93950,7 +95962,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "2515975f-b291-4894-8b59-e36b4106d30f")
 		(at 121.5211 101.6636 180)
@@ -94003,6 +96015,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94017,7 +96030,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "1X06-SMD-FEMALE"
+	(footprint "step800_r1:1X06-SMD-FEMALE"
 		(layer "B.Cu")
 		(uuid "2faecbe0-ad93-4e75-b6ca-56a514281fc9")
 		(at 117.7111 73.7236)
@@ -94072,6 +96085,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -7.5 -8.05)
@@ -94175,7 +96189,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "323ab58b-9433-4e51-88d4-9d4709802476")
 		(at 186.2911 73.7236 180)
@@ -94228,6 +96242,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94242,7 +96257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "32e5f5cd-f98c-4600-ad01-64d95c29415d")
 		(at 127.8711 74.9936 180)
@@ -94295,6 +96310,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94309,7 +96325,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "45dcd04b-a589-4854-a14f-5a0d9bd9a0d5")
 		(at 134.2211 90.2336 180)
@@ -94362,6 +96378,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94376,7 +96393,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "46cfbdc5-495a-4c7f-a165-13259d9c7ec5")
 		(at 110.0911 119.4436 -90)
@@ -94431,6 +96448,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -94444,7 +96462,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "4bb193e0-a628-4fbf-8144-ca01b514287a")
 		(at 132.9511 73.7236 180)
@@ -94497,6 +96515,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94511,7 +96530,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "4c6ec150-4b53-4b40-835c-137fbfd38371")
 		(at 121.5211 94.0436 180)
@@ -94564,6 +96583,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94578,7 +96598,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "53351141-902f-43dd-a226-556192853de5")
 		(at 121.5211 96.5836 180)
@@ -94631,6 +96651,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94645,7 +96666,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "537ab484-8919-4bad-8484-c65abc43e2a8")
 		(at 112.6311 119.4436 -90)
@@ -94700,6 +96721,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -94713,7 +96735,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "54f4a76d-1ca3-4f4e-930c-c57cc51e8fe1")
 		(at 200.2611 119.4436 180)
@@ -94766,6 +96788,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94780,7 +96803,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_D1.6"
+	(footprint "step800_r1:TESTPOINT_D1.6"
 		(layer "B.Cu")
 		(uuid "5ab1428a-f7d8-4a1c-b49a-2272f8e374a7")
 		(at 200.2611 88.9636 180)
@@ -94836,6 +96859,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd roundrect
 			(at 0 0 180)
@@ -94850,7 +96874,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "5e44a7d4-1aac-4c0a-9ad3-3524807d822c")
 		(at 127.8711 67.3736 180)
@@ -94903,6 +96927,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -94917,7 +96942,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_D1.6"
+	(footprint "step800_r1:TESTPOINT_D1.6"
 		(layer "B.Cu")
 		(uuid "614ab902-6098-4750-bd19-cb83b3befc40")
 		(at 200.2611 83.8836 180)
@@ -94973,6 +96998,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd roundrect
 			(at 0 0 180)
@@ -94987,7 +97013,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "645c0b74-c384-4cb5-b2c1-925324834f9e")
 		(at 146.9211 119.4436 180)
@@ -95040,6 +97066,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -95054,7 +97081,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "669c1f8e-afbc-4ea7-8c3c-f0a3ce33bead")
 		(at 120.2511 119.4436 -90)
@@ -95109,6 +97136,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -95122,7 +97150,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "69062126-89e9-465c-a243-8c31e4d3ae74")
 		(at 150.7311 73.7236 180)
@@ -95175,6 +97203,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -95189,7 +97218,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "6cfe532f-f88d-455f-98b0-5252003deab7")
 		(at 127.8711 69.9136 180)
@@ -95242,6 +97271,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -95256,7 +97286,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "6d907dbb-283d-4666-a5a9-cd18e963f286")
 		(at 182.4811 119.4436)
@@ -95309,6 +97339,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0)
@@ -95323,7 +97354,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PONOOR_LOGO_6MM"
+	(footprint "step800_r1:PONOOR_LOGO_6MM"
 		(layer "B.Cu")
 		(uuid "796bbcc4-c722-4c8f-9c3a-0a16c1a5c624")
 		(at 204.0711 132.1436 90)
@@ -95376,6 +97407,7 @@
 				(justify mirror)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -122883,7 +124915,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "7f185326-9220-4938-bf4b-d66fbdfc05f0")
 		(at 164.7011 119.4436 180)
@@ -122936,6 +124968,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -122950,7 +124983,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "7f816433-906e-4e53-b3e2-926957b71331")
 		(at 121.5211 108.0136 -90)
@@ -123003,6 +125036,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 270)
@@ -123017,7 +125051,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "90705b93-78ed-49a2-9a44-6eefb7ff0351")
 		(at 127.8711 77.5336 180)
@@ -123070,6 +125104,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -123084,7 +125119,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "WEEE_13MM"
+	(footprint "step800_r1:WEEE_13MM"
 		(layer "B.Cu")
 		(uuid "932485e8-b0a9-413d-82fa-103cf61471d4")
 		(at 176.1311 134.6836 90)
@@ -123136,6 +125171,7 @@
 				(justify mirror)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -141667,7 +143703,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_D1.6"
+	(footprint "step800_r1:TESTPOINT_D1.6"
 		(layer "B.Cu")
 		(uuid "95c14880-3a0a-4ab5-868d-83d5d774b416")
 		(at 200.2611 86.4236 180)
@@ -141723,6 +143759,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd roundrect
 			(at 0 0 180)
@@ -141737,7 +143774,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "98aaa8fe-194d-4e27-926a-a1c627bd1c06")
 		(at 196.4511 135.9536 180)
@@ -141790,6 +143827,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -141804,7 +143842,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "CE_5MM"
+	(footprint "step800_r1:CE_5MM"
 		(layer "B.Cu")
 		(uuid "a27deeac-f23d-4e05-9eb0-cf79b397fc26")
 		(at 192.6411 134.6836 90)
@@ -141856,6 +143894,7 @@
 				(justify mirror)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -185995,7 +188034,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "a2a66562-33cd-4877-ba61-595ab87f6c00")
 		(at 92.3111 104.2036 180)
@@ -186048,6 +188087,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186062,7 +188102,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "ab8e4b1a-9964-4889-a381-a714f873a9e3")
 		(at 160.8911 135.9536 180)
@@ -186115,6 +188155,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186129,7 +188170,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "b1495d29-0282-4cb9-8e8b-908f5db01435")
 		(at 121.5211 91.5036 180)
@@ -186182,6 +188223,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186196,7 +188238,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "bbb73594-f97c-4596-b82d-6dc21b860e1f")
 		(at 107.5511 119.4436 -90)
@@ -186251,6 +188293,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -186264,7 +188307,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "bf9abec7-cd28-4a02-8f91-4d454b60c1fe")
 		(at 124.0611 134.6836 180)
@@ -186317,6 +188360,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186331,7 +188375,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "cc1318ee-3ed2-4927-885f-7bc69915d50d")
 		(at 121.5211 99.1236 180)
@@ -186384,6 +188428,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186398,7 +188443,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "d4035482-20d2-4f2a-9a40-cc6b5fb1234c")
 		(at 168.5111 73.7236 180)
@@ -186451,6 +188496,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186465,7 +188511,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "B.Cu")
 		(uuid "db969a4d-34c0-4209-9f49-f0232033d8e3")
 		(at 115.1711 83.8836 90)
@@ -186519,6 +188565,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.635 -1.397)
@@ -186583,8 +188630,19 @@
 			(uuid "53afa340-9060-4ddd-b57a-752313f6c6ec")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "dcb08d7c-47c8-4bf3-be05-ec5acc83ab8b")
 		(at 187.5611 90.2336 180)
@@ -186637,6 +188695,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186651,7 +188710,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "df1f3dc8-d6cc-4ef3-b569-870b9de89116")
 		(at 105.0111 119.4436 -90)
@@ -186706,6 +188765,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -186719,7 +188779,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_D1.6"
+	(footprint "step800_r1:TESTPOINT_D1.6"
 		(layer "B.Cu")
 		(uuid "e0a8d6ae-18b4-43f1-824e-78003c5bae11")
 		(at 200.2611 81.3436 180)
@@ -186775,6 +188835,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" smd roundrect
 			(at 0 0 180)
@@ -186789,7 +188850,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "R0603"
+	(footprint "step800_r1:R0603"
 		(layer "B.Cu")
 		(uuid "e7595220-1d5e-46f8-a870-73200dddd69c")
 		(at 118.9811 83.8836 -90)
@@ -186843,6 +188904,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.635 1.397)
@@ -186907,8 +188969,19 @@
 			(uuid "3b9a97d9-8cfc-4bfe-bbe3-cfb96d3dc854")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "e769b44e-9a83-4fe5-8837-dcabd96f3d3a")
 		(at 92.3111 100.3936 180)
@@ -186961,6 +189034,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -186975,7 +189049,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PAD.03X.05"
+	(footprint "step800_r1:PAD.03X.05"
 		(layer "B.Cu")
 		(uuid "fa2f9eca-566e-44e4-a57a-a2da34a85e16")
 		(at 169.7811 90.2336 180)
@@ -187028,6 +189102,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd roundrect
 			(at 0 0 180)
@@ -187042,7 +189117,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TESTPOINT_3X1"
+	(footprint "step800_r1:TESTPOINT_3X1"
 		(layer "B.Cu")
 		(uuid "fe07aae7-1946-4ca3-b5bc-da4dbfe99e9d")
 		(at 117.7111 119.4436 -90)
@@ -187097,6 +189172,7 @@
 				(justify mirror)
 			)
 		)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "P$1" smd rect
 			(at 0 0 90)
@@ -187109,72 +189185,6 @@
 			(uuid "67e53a04-6a68-48de-811f-4a33147bfb59")
 		)
 		(embedded_fonts no)
-	)
-	(gr_circle
-		(center 98.5011 60.0036)
-		(end 100.3011 60.0036)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Cu")
-		(uuid "1ccb0e34-1406-400f-bbaf-036def97d778")
-	)
-	(gr_circle
-		(center 178.5011 150.0036)
-		(end 180.3011 150.0036)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Cu")
-		(uuid "61afe752-9e86-46a8-968f-4a67d8d7ca68")
-	)
-	(gr_circle
-		(center 195.5011 60.0036)
-		(end 197.312175 60.0036)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Cu")
-		(uuid "12a246af-1274-4f8a-aa8d-c7995306f364")
-	)
-	(gr_circle
-		(center 98.5011 60.0036)
-		(end 100.0011 60.0036)
-		(stroke
-			(width 1.016)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Mask")
-		(uuid "3754b5ae-66ec-4e65-a2ab-6639ea5209fd")
-	)
-	(gr_circle
-		(center 178.5011 150.0036)
-		(end 180.0011 150.0036)
-		(stroke
-			(width 1.016)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Mask")
-		(uuid "f0ac4eb3-636b-4b43-9a42-d807b83291c9")
-	)
-	(gr_circle
-		(center 195.5011 60.0036)
-		(end 197.0011 60.0036)
-		(stroke
-			(width 1.016)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Mask")
-		(uuid "025b5bf2-59ba-4d55-b82b-1b8a87284f84")
 	)
 	(gr_line
 		(start 108.8211 125.7936)
@@ -187306,37 +189316,6 @@
 		(layer "F.SilkS")
 		(uuid "c65517ef-c2c3-4bff-ac68-ced490318b73")
 	)
-	(gr_line
-		(start 88.5011 60.0036)
-		(end 88.5011 63.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "fd757ac3-2eb9-4d0f-be0d-dbf7092f686b")
-	)
-	(gr_arc
-		(start 88.5011 60.0036)
-		(mid 89.965566 56.468066)
-		(end 93.5011 55.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "548ce3fc-0d4f-4511-b528-eaea55e78e7b")
-	)
-	(gr_line
-		(start 88.5011 63.0036)
-		(end 93.5011 63.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "bc436a2b-f0b6-46c5-8fbd-ddba0f810328")
-	)
 	(gr_arc
 		(start 88.5011 69.0036)
 		(mid 89.672673 66.175173)
@@ -187357,26 +189336,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "4d52eb3a-06ae-4547-a46b-05769d53db0a")
-	)
-	(gr_line
-		(start 88.5011 147.0036)
-		(end 88.5011 150.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "d3e15ce6-059c-498a-b0aa-07d28a346361")
-	)
-	(gr_line
-		(start 88.5011 147.0036)
-		(end 93.5011 147.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "07db2304-d1a9-4aeb-bea6-39f7f064ba40")
 	)
 	(gr_arc
 		(start 92.5011 145.0036)
@@ -187400,27 +189359,6 @@
 		(uuid "affbd9fe-cdd7-45ef-90ca-fb0114096752")
 	)
 	(gr_line
-		(start 93.5011 55.0036)
-		(end 202.5011 55.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "475dd1d1-74ff-4bb4-9f35-08da6410a1c6")
-	)
-	(gr_arc
-		(start 93.5011 63.0036)
-		(mid 94.208207 63.296493)
-		(end 94.5011 64.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "dbabcb30-730e-4324-bc20-9b81026474b9")
-	)
-	(gr_line
 		(start 93.5011 65.0036)
 		(end 92.5011 65.0036)
 		(stroke
@@ -187440,17 +189378,6 @@
 		(layer "Edge.Cuts")
 		(uuid "878b6a71-1648-4262-8e83-857efe5f6d5b")
 	)
-	(gr_arc
-		(start 93.5011 145.0036)
-		(mid 94.208207 145.296493)
-		(end 94.5011 146.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "3bcde885-d4c0-4e7e-bb39-6722c738f291")
-	)
 	(gr_line
 		(start 93.5011 145.0036)
 		(end 203.5011 145.0036)
@@ -187462,93 +189389,6 @@
 		(uuid "7ec9debe-82f6-4fc2-a7cf-2c1ebea4bdcb")
 	)
 	(gr_arc
-		(start 93.5011 155.0036)
-		(mid 89.965566 153.539134)
-		(end 88.5011 150.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "3528fcff-f9ac-4145-97fc-19ce3ec7b4a6")
-	)
-	(gr_arc
-		(start 94.5011 64.0036)
-		(mid 94.208207 64.710707)
-		(end 93.5011 65.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "0212047e-11f7-4ed9-b2bd-610894ed754f")
-	)
-	(gr_arc
-		(start 94.5011 146.0036)
-		(mid 94.208207 146.710707)
-		(end 93.5011 147.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "09625ecf-16fa-413f-a6bd-dd5632f5bb3d")
-	)
-	(gr_arc
-		(start 202.5011 55.0036)
-		(mid 206.536634 56.260959)
-		(end 208.5011 60.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "ee1d1156-9e69-4dde-b7c8-72746f54de55")
-	)
-	(gr_arc
-		(start 202.5011 64.0036)
-		(mid 202.793993 63.296493)
-		(end 203.5011 63.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "3bb7f22c-6c2f-43d3-b3d3-e0b73e059937")
-	)
-	(gr_arc
-		(start 202.5011 146.0036)
-		(mid 202.793993 145.296493)
-		(end 203.5011 145.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "ef486a1a-6b66-4b03-a0ba-78e2266b56c4")
-	)
-	(gr_line
-		(start 202.5011 155.0036)
-		(end 93.5011 155.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "aacdaceb-9ae4-4b0f-b3f2-c446ea7efa60")
-	)
-	(gr_arc
-		(start 203.5011 65.0036)
-		(mid 202.793993 64.710707)
-		(end 202.5011 64.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "618ee9a3-e360-4bfc-8ea7-b0071834412c")
-	)
-	(gr_arc
 		(start 203.5011 65.0036)
 		(mid 206.829527 65.968066)
 		(end 208.5011 69.0036)
@@ -187558,37 +189398,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "53a73192-60cd-4117-bb0c-15b522b4fc7d")
-	)
-	(gr_arc
-		(start 203.5011 147.0036)
-		(mid 202.793993 146.710707)
-		(end 202.5011 146.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "54177d18-bc25-401d-a816-4b9b0d891189")
-	)
-	(gr_line
-		(start 208.5011 63.0036)
-		(end 203.5011 63.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "08b55a58-c27e-4f6c-9b3d-e0a0649de1d6")
-	)
-	(gr_line
-		(start 208.5011 63.0036)
-		(end 208.5011 60.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "60f913b9-5a6c-402b-8b7b-471294fe7109")
 	)
 	(gr_line
 		(start 208.5011 69.0036)
@@ -187610,37 +189419,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "e4349d49-846c-4e60-bac1-c6d377b2d83b")
-	)
-	(gr_line
-		(start 208.5011 147.0036)
-		(end 203.5011 147.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "6b6fa89c-6037-4a65-af24-99c2532ee9d3")
-	)
-	(gr_line
-		(start 208.5011 147.0036)
-		(end 208.5011 150.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "0f84d6c7-84bd-406e-973c-06109dcd2986")
-	)
-	(gr_arc
-		(start 208.5011 150.0036)
-		(mid 206.536634 153.746241)
-		(end 202.5011 155.0036)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "395ea958-0679-4251-9d78-9fa3ae5ad477")
 	)
 	(gr_circle
 		(center 149.5011 102.0036)
@@ -229550,60 +231328,6 @@
 		)
 	)
 	(zone
-		(layer "F.Cu")
-		(uuid "100a11ac-de8b-4f55-a4a2-39f0b2adfa5b")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads not_allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 100.7091 60.0036) (xy 100.689399 59.709302) (xy 100.630648 59.420257) (xy 100.533895 59.14162)
-				(xy 100.400867 58.878366) (xy 100.233937 58.635192) (xy 100.036085 58.416437) (xy 99.810841 58.226005)
-				(xy 99.562225 58.067295) (xy 99.294672 57.943137) (xy 99.012959 57.855749) (xy 98.722111 57.806689)
-				(xy 98.42732 57.796833) (xy 98.133845 57.826357) (xy 97.846924 57.894734) (xy 97.571676 58.000743)
-				(xy 97.313014 58.142494) (xy 97.075554 58.317456) (xy 96.863532 58.522507) (xy 96.680733 58.753989)
-				(xy 96.530418 59.00777) (xy 96.415271 59.279321) (xy 96.337345 59.563797) (xy 96.298031 59.856122)
-				(xy 96.298031 60.151078) (xy 96.337345 60.443403) (xy 96.415271 60.727879) (xy 96.530418 60.99943)
-				(xy 96.680733 61.253211) (xy 96.863532 61.484693) (xy 97.075554 61.689744) (xy 97.313014 61.864706)
-				(xy 97.571676 62.006457) (xy 97.846924 62.112466) (xy 98.133845 62.180843) (xy 98.42732 62.210367)
-				(xy 98.722111 62.200511) (xy 99.012959 62.151451) (xy 99.294672 62.064063) (xy 99.562225 61.939905)
-				(xy 99.810841 61.781195) (xy 100.036085 61.590763) (xy 100.233937 61.372008) (xy 100.400867 61.128834)
-				(xy 100.533895 60.86558) (xy 100.630648 60.586943) (xy 100.689399 60.297898)
-			)
-		)
-		(polygon
-			(pts
-				(xy 99.6931 60.0036) (xy 99.672804 59.784571) (xy 99.612607 59.573) (xy 99.514559 59.376093) (xy 99.381999 59.200555)
-				(xy 99.21944 59.052363) (xy 99.03242 58.936565) (xy 98.827306 58.857104) (xy 98.611084 58.816685)
-				(xy 98.391116 58.816685) (xy 98.174894 58.857104) (xy 97.96978 58.936565) (xy 97.78276 59.052363)
-				(xy 97.620201 59.200555) (xy 97.487641 59.376093) (xy 97.389593 59.573) (xy 97.329396 59.784571)
-				(xy 97.3091 60.0036) (xy 97.329396 60.222629) (xy 97.389593 60.4342) (xy 97.487641 60.631107) (xy 97.620201 60.806645)
-				(xy 97.78276 60.954837) (xy 97.96978 61.070635) (xy 98.174894 61.150096) (xy 98.391116 61.190515)
-				(xy 98.611084 61.190515) (xy 98.827306 61.150096) (xy 99.03242 61.070635) (xy 99.21944 60.954837)
-				(xy 99.381999 60.806645) (xy 99.514559 60.631107) (xy 99.612607 60.4342) (xy 99.672804 60.222629)
-				(xy 99.6931 60.0036)
-			)
-		)
-	)
-	(zone
 		(net "32V")
 		(layer "F.Cu")
 		(uuid "1065127b-37c2-4c59-8e24-c0680ac7a6fd")
@@ -229666,60 +231390,6 @@
 				(xy 142.147706 84.5186) (xy 142.8571 84.5186) (xy 142.8571 85.608995) (xy 143.1111 85.862995) (xy 143.1111 86.857205)
 				(xy 142.782705 87.1856) (xy 141.534495 87.1856) (xy 140.4441 86.095205) (xy 140.4441 83.703995)
 				(xy 140.772495 83.3756) (xy 141.004705 83.3756)
-			)
-		)
-	)
-	(zone
-		(layer "F.Cu")
-		(uuid "160db492-6dfc-458c-94be-70629477a6fe")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads not_allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 197.7091 60.0036) (xy 197.689399 59.709302) (xy 197.630648 59.420257) (xy 197.533895 59.14162)
-				(xy 197.400867 58.878366) (xy 197.233937 58.635192) (xy 197.036085 58.416437) (xy 196.810841 58.226005)
-				(xy 196.562225 58.067295) (xy 196.294672 57.943137) (xy 196.012959 57.855749) (xy 195.722111 57.806689)
-				(xy 195.42732 57.796833) (xy 195.133845 57.826357) (xy 194.846924 57.894734) (xy 194.571676 58.000743)
-				(xy 194.313014 58.142494) (xy 194.075554 58.317456) (xy 193.863532 58.522507) (xy 193.680733 58.753989)
-				(xy 193.530418 59.00777) (xy 193.415271 59.279321) (xy 193.337345 59.563797) (xy 193.298031 59.856122)
-				(xy 193.298031 60.151078) (xy 193.337345 60.443403) (xy 193.415271 60.727879) (xy 193.530418 60.99943)
-				(xy 193.680733 61.253211) (xy 193.863532 61.484693) (xy 194.075554 61.689744) (xy 194.313014 61.864706)
-				(xy 194.571676 62.006457) (xy 194.846924 62.112466) (xy 195.133845 62.180843) (xy 195.42732 62.210367)
-				(xy 195.722111 62.200511) (xy 196.012959 62.151451) (xy 196.294672 62.064063) (xy 196.562225 61.939905)
-				(xy 196.810841 61.781195) (xy 197.036085 61.590763) (xy 197.233937 61.372008) (xy 197.400867 61.128834)
-				(xy 197.533895 60.86558) (xy 197.630648 60.586943) (xy 197.689399 60.297898)
-			)
-		)
-		(polygon
-			(pts
-				(xy 196.6931 60.0036) (xy 196.672804 59.784571) (xy 196.612607 59.573) (xy 196.514559 59.376093)
-				(xy 196.381999 59.200555) (xy 196.21944 59.052363) (xy 196.03242 58.936565) (xy 195.827306 58.857104)
-				(xy 195.611084 58.816685) (xy 195.391116 58.816685) (xy 195.174894 58.857104) (xy 194.96978 58.936565)
-				(xy 194.78276 59.052363) (xy 194.620201 59.200555) (xy 194.487641 59.376093) (xy 194.389593 59.573)
-				(xy 194.329396 59.784571) (xy 194.3091 60.0036) (xy 194.329396 60.222629) (xy 194.389593 60.4342)
-				(xy 194.487641 60.631107) (xy 194.620201 60.806645) (xy 194.78276 60.954837) (xy 194.96978 61.070635)
-				(xy 195.174894 61.150096) (xy 195.391116 61.190515) (xy 195.611084 61.190515) (xy 195.827306 61.150096)
-				(xy 196.03242 61.070635) (xy 196.21944 60.954837) (xy 196.381999 60.806645) (xy 196.514559 60.631107)
-				(xy 196.612607 60.4342) (xy 196.672804 60.222629) (xy 196.6931 60.0036)
 			)
 		)
 	)
@@ -230255,60 +231925,6 @@
 		)
 	)
 	(zone
-		(layer "F.Cu")
-		(uuid "5482dae6-31ae-4eef-9676-4763e863f938")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads not_allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 180.7091 150.0036) (xy 180.689399 149.709302) (xy 180.630648 149.420257) (xy 180.533895 149.14162)
-				(xy 180.400867 148.878366) (xy 180.233937 148.635192) (xy 180.036085 148.416437) (xy 179.810841 148.226005)
-				(xy 179.562225 148.067295) (xy 179.294672 147.943137) (xy 179.012959 147.855749) (xy 178.722111 147.806689)
-				(xy 178.42732 147.796833) (xy 178.133845 147.826357) (xy 177.846924 147.894734) (xy 177.571676 148.000743)
-				(xy 177.313014 148.142494) (xy 177.075554 148.317456) (xy 176.863532 148.522507) (xy 176.680733 148.753989)
-				(xy 176.530418 149.00777) (xy 176.415271 149.279321) (xy 176.337345 149.563797) (xy 176.298031 149.856122)
-				(xy 176.298031 150.151078) (xy 176.337345 150.443403) (xy 176.415271 150.727879) (xy 176.530418 150.99943)
-				(xy 176.680733 151.253211) (xy 176.863532 151.484693) (xy 177.075554 151.689744) (xy 177.313014 151.864706)
-				(xy 177.571676 152.006457) (xy 177.846924 152.112466) (xy 178.133845 152.180843) (xy 178.42732 152.210367)
-				(xy 178.722111 152.200511) (xy 179.012959 152.151451) (xy 179.294672 152.064063) (xy 179.562225 151.939905)
-				(xy 179.810841 151.781195) (xy 180.036085 151.590763) (xy 180.233937 151.372008) (xy 180.400867 151.128834)
-				(xy 180.533895 150.86558) (xy 180.630648 150.586943) (xy 180.689399 150.297898)
-			)
-		)
-		(polygon
-			(pts
-				(xy 179.6931 150.0036) (xy 179.672804 149.784571) (xy 179.612607 149.573) (xy 179.514559 149.376093)
-				(xy 179.381999 149.200555) (xy 179.21944 149.052363) (xy 179.03242 148.936565) (xy 178.827306 148.857104)
-				(xy 178.611084 148.816685) (xy 178.391116 148.816685) (xy 178.174894 148.857104) (xy 177.96978 148.936565)
-				(xy 177.78276 149.052363) (xy 177.620201 149.200555) (xy 177.487641 149.376093) (xy 177.389593 149.573)
-				(xy 177.329396 149.784571) (xy 177.3091 150.0036) (xy 177.329396 150.222629) (xy 177.389593 150.4342)
-				(xy 177.487641 150.631107) (xy 177.620201 150.806645) (xy 177.78276 150.954837) (xy 177.96978 151.070635)
-				(xy 178.174894 151.150096) (xy 178.391116 151.190515) (xy 178.611084 151.190515) (xy 178.827306 151.150096)
-				(xy 179.03242 151.070635) (xy 179.21944 150.954837) (xy 179.381999 150.806645) (xy 179.514559 150.631107)
-				(xy 179.612607 150.4342) (xy 179.672804 150.222629) (xy 179.6931 150.0036)
-			)
-		)
-	)
-	(zone
 		(net "32V")
 		(layer "F.Cu")
 		(uuid "54fb0895-8146-405e-80db-d60915fa8b53")
@@ -230370,36 +231986,6 @@
 		(polygon
 			(pts
 				(xy 140.6981 101.7906) (xy 132.8241 101.7906) (xy 132.8241 96.4566) (xy 140.6981 96.4566)
-			)
-		)
-	)
-	(zone
-		(layer "F.Cu")
-		(uuid "5c258b94-b214-4c1a-98d5-4e8343d2bac6")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.254)
-		)
-		(min_thickness 0.1524)
-		(fill
-			(thermal_gap 0.3548)
-			(thermal_bridge_width 0.3548)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 202.6535 146.8512) (xy 208.6535 146.8512) (xy 208.6535 150.006925) (xy 208.634038 150.452674)
-				(xy 208.575367 150.89833) (xy 208.478076 151.337177) (xy 208.342909 151.765875) (xy 208.170892 152.181159)
-				(xy 207.963335 152.579873) (xy 207.721818 152.958978) (xy 207.448178 153.315592) (xy 207.1445 153.647)
-				(xy 206.813092 153.950678) (xy 206.456478 154.224318) (xy 206.077373 154.465835) (xy 205.678659 154.673392)
-				(xy 205.263375 154.845409) (xy 204.834677 154.980576) (xy 204.39583 155.077867) (xy 203.950174 155.136538)
-				(xy 203.504425 155.156) (xy 93.497775 155.156) (xy 93.052026 155.136538) (xy 92.60637 155.077867)
-				(xy 92.167523 154.980576) (xy 91.738825 154.845409) (xy 91.323541 154.673392) (xy 90.924827 154.465835)
-				(xy 90.545722 154.224318) (xy 90.189108 153.950678) (xy 89.8577 153.647) (xy 89.554022 153.315592)
-				(xy 89.280382 152.958978) (xy 89.038865 152.579873) (xy 88.831308 152.181159) (xy 88.659291 151.765875)
-				(xy 88.524124 151.337177) (xy 88.426833 150.89833) (xy 88.368162 150.452674) (xy 88.3487 150.006925)
-				(xy 88.3487 146.8512) (xy 94.3487 146.8512) (xy 94.3487 144.8512) (xy 202.6535 144.8512)
 			)
 		)
 	)
@@ -230790,36 +232376,6 @@
 			(pts
 				(xy 187.3071 126.121995) (xy 187.3071 127.116205) (xy 186.978705 127.4446) (xy 185.730495 127.4446)
 				(xy 185.4021 127.116205) (xy 185.4021 126.248995) (xy 185.730495 125.9206) (xy 187.105705 125.9206)
-			)
-		)
-	)
-	(zone
-		(layer "F.Cu")
-		(uuid "a026a6db-b3dd-4380-a0ae-97d171408256")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.254)
-		)
-		(min_thickness 0.1524)
-		(fill
-			(thermal_gap 0.3548)
-			(thermal_bridge_width 0.3548)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 203.009172 54.872084) (xy 203.513774 54.934982) (xy 204.011457 55.039335) (xy 204.498824 55.184431)
-				(xy 204.972544 55.369277) (xy 205.42938 55.592611) (xy 205.866215 55.852908) (xy 206.280062 56.148389)
-				(xy 206.668095 56.477037) (xy 207.027663 56.836605) (xy 207.356311 57.224638) (xy 207.651792 57.638485)
-				(xy 207.912089 58.07532) (xy 208.135423 58.532156) (xy 208.320269 59.005876) (xy 208.465365 59.493243)
-				(xy 208.570366 59.994018) (xy 208.6535 60.997297) (xy 208.6535 63.156) (xy 202.6535 63.156) (xy 202.6535 65.156)
-				(xy 94.3487 65.156) (xy 94.3487 63.156) (xy 88.3487 63.156) (xy 88.3487 60.000275) (xy 88.368162 59.554526)
-				(xy 88.426833 59.10887) (xy 88.524124 58.670023) (xy 88.659291 58.241325) (xy 88.831308 57.826041)
-				(xy 89.038865 57.427327) (xy 89.280382 57.048222) (xy 89.554022 56.691608) (xy 89.8577 56.3602)
-				(xy 90.189108 56.056522) (xy 90.545722 55.782882) (xy 90.924827 55.541365) (xy 91.323541 55.333808)
-				(xy 91.738825 55.161791) (xy 92.167523 55.026624) (xy 92.60637 54.929333) (xy 93.052026 54.870662)
-				(xy 93.497775 54.8512) (xy 202.50425 54.8512)
 			)
 		)
 	)
@@ -231811,36 +233367,6 @@
 		)
 	)
 	(zone
-		(layer "B.Cu")
-		(uuid "ba3c5dc5-2395-43a4-9dff-bbb74fa6b390")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.254)
-		)
-		(min_thickness 0.1524)
-		(fill
-			(thermal_gap 0.3548)
-			(thermal_bridge_width 0.3548)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 203.009172 54.872084) (xy 203.513774 54.934982) (xy 204.011457 55.039335) (xy 204.498824 55.184431)
-				(xy 204.972544 55.369277) (xy 205.42938 55.592611) (xy 205.866215 55.852908) (xy 206.280062 56.148389)
-				(xy 206.668095 56.477037) (xy 207.027663 56.836605) (xy 207.356311 57.224638) (xy 207.651792 57.638485)
-				(xy 207.912089 58.07532) (xy 208.135423 58.532156) (xy 208.320269 59.005876) (xy 208.465365 59.493243)
-				(xy 208.570366 59.994018) (xy 208.6535 60.997297) (xy 208.6535 63.156) (xy 202.6535 63.156) (xy 202.6535 65.156)
-				(xy 94.3487 65.156) (xy 94.3487 63.156) (xy 88.3487 63.156) (xy 88.3487 60.000275) (xy 88.368162 59.554526)
-				(xy 88.426833 59.10887) (xy 88.524124 58.670023) (xy 88.659291 58.241325) (xy 88.831308 57.826041)
-				(xy 89.038865 57.427327) (xy 89.280382 57.048222) (xy 89.554022 56.691608) (xy 89.8577 56.3602)
-				(xy 90.189108 56.056522) (xy 90.545722 55.782882) (xy 90.924827 55.541365) (xy 91.323541 55.333808)
-				(xy 91.738825 55.161791) (xy 92.167523 55.026624) (xy 92.60637 54.929333) (xy 93.052026 54.870662)
-				(xy 93.497775 54.8512) (xy 202.50425 54.8512)
-			)
-		)
-	)
-	(zone
 		(net "GND")
 		(layer "B.Cu")
 		(uuid "cb996f7a-0dd5-4ae8-9857-b97cfe5e0335")
@@ -231858,36 +233384,6 @@
 		(polygon
 			(pts
 				(xy 96.2481 144.9706) (xy 87.1041 144.9706) (xy 87.1041 137.0966) (xy 96.2481 137.0966)
-			)
-		)
-	)
-	(zone
-		(layer "B.Cu")
-		(uuid "db166089-c5d1-4d0e-8662-c1a9155335be")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.254)
-		)
-		(min_thickness 0.1524)
-		(fill
-			(thermal_gap 0.3548)
-			(thermal_bridge_width 0.3548)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 202.6535 146.8512) (xy 208.6535 146.8512) (xy 208.6535 150.006925) (xy 208.634038 150.452674)
-				(xy 208.575367 150.89833) (xy 208.478076 151.337177) (xy 208.342909 151.765875) (xy 208.170892 152.181159)
-				(xy 207.963335 152.579873) (xy 207.721818 152.958978) (xy 207.448178 153.315592) (xy 207.1445 153.647)
-				(xy 206.813092 153.950678) (xy 206.456478 154.224318) (xy 206.077373 154.465835) (xy 205.678659 154.673392)
-				(xy 205.263375 154.845409) (xy 204.834677 154.980576) (xy 204.39583 155.077867) (xy 203.950174 155.136538)
-				(xy 203.504425 155.156) (xy 93.497775 155.156) (xy 93.052026 155.136538) (xy 92.60637 155.077867)
-				(xy 92.167523 154.980576) (xy 91.738825 154.845409) (xy 91.323541 154.673392) (xy 90.924827 154.465835)
-				(xy 90.545722 154.224318) (xy 90.189108 153.950678) (xy 89.8577 153.647) (xy 89.554022 153.315592)
-				(xy 89.280382 152.958978) (xy 89.038865 152.579873) (xy 88.831308 152.181159) (xy 88.659291 151.765875)
-				(xy 88.524124 151.337177) (xy 88.426833 150.89833) (xy 88.368162 150.452674) (xy 88.3487 150.006925)
-				(xy 88.3487 146.8512) (xy 94.3487 146.8512) (xy 94.3487 144.8512) (xy 202.6535 144.8512)
 			)
 		)
 	)
@@ -231997,36 +233493,6 @@
 		)
 	)
 	(zone
-		(layer "In1.Cu")
-		(uuid "51da6060-67ce-43df-be21-442b4bb79015")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.000001)
-		)
-		(min_thickness 0.127)
-		(fill
-			(thermal_gap 0.304)
-			(thermal_bridge_width 0.304)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 202.6281 146.8766) (xy 208.6281 146.8766) (xy 208.6281 150.006371) (xy 208.60871 150.450458)
-				(xy 208.550329 150.893915) (xy 208.453518 151.330596) (xy 208.319018 151.757179) (xy 208.14785 152.170415)
-				(xy 207.941317 152.567161) (xy 207.700991 152.944396) (xy 207.428702 153.29925) (xy 207.126522 153.629022)
-				(xy 206.79675 153.931202) (xy 206.441896 154.203491) (xy 206.064661 154.443817) (xy 205.667915 154.65035)
-				(xy 205.254679 154.821518) (xy 204.828096 154.956018) (xy 204.391415 155.052829) (xy 203.947958 155.11121)
-				(xy 203.503871 155.1306) (xy 93.498329 155.1306) (xy 93.054242 155.11121) (xy 92.610785 155.052829)
-				(xy 92.174104 154.956018) (xy 91.747521 154.821518) (xy 91.334285 154.65035) (xy 90.937539 154.443817)
-				(xy 90.560304 154.203491) (xy 90.20545 153.931202) (xy 89.875678 153.629022) (xy 89.573498 153.29925)
-				(xy 89.301209 152.944396) (xy 89.060883 152.567161) (xy 88.85435 152.170415) (xy 88.683182 151.757179)
-				(xy 88.548682 151.330596) (xy 88.451871 150.893915) (xy 88.39349 150.450458) (xy 88.3741 150.006371)
-				(xy 88.3741 146.8766) (xy 94.3741 146.8766) (xy 94.3741 144.8766) (xy 202.6281 144.8766)
-			)
-		)
-	)
-	(zone
 		(net "GND")
 		(layer "In1.Cu")
 		(uuid "586cacf1-c850-43f8-93a2-0b031afee0c1")
@@ -232074,36 +233540,6 @@
 		(polygon
 			(pts
 				(xy 128.8281 71.7306) (xy 128.3741 71.7306) (xy 128.3741 65.8766) (xy 128.8281 65.8766)
-			)
-		)
-	)
-	(zone
-		(layer "In1.Cu")
-		(uuid "7b03dcb3-3a21-4dbf-bf36-e9f7db60bf9c")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.000001)
-		)
-		(min_thickness 0.127)
-		(fill
-			(thermal_gap 0.304)
-			(thermal_bridge_width 0.304)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 203.007073 54.897419) (xy 203.509589 54.960057) (xy 204.005216 55.063979) (xy 204.490569 55.208476)
-				(xy 204.962332 55.392557) (xy 205.417281 55.614968) (xy 205.852311 55.87419) (xy 206.264448 56.168451)
-				(xy 206.650877 56.49574) (xy 207.00896 56.853823) (xy 207.336249 57.240252) (xy 207.63051 57.652389)
-				(xy 207.889732 58.087419) (xy 208.112143 58.542368) (xy 208.296224 59.014131) (xy 208.440721 59.499484)
-				(xy 208.545183 59.997687) (xy 208.6281 60.998347) (xy 208.6281 63.1306) (xy 202.6281 63.1306) (xy 202.6281 65.1306)
-				(xy 94.3741 65.1306) (xy 94.3741 63.1306) (xy 88.3741 63.1306) (xy 88.3741 60.000829) (xy 88.39349 59.556742)
-				(xy 88.451871 59.113285) (xy 88.548682 58.676604) (xy 88.683182 58.250021) (xy 88.85435 57.836785)
-				(xy 89.060883 57.440039) (xy 89.301209 57.062804) (xy 89.573498 56.70795) (xy 89.875678 56.378178)
-				(xy 90.20545 56.075998) (xy 90.560304 55.803709) (xy 90.937539 55.563383) (xy 91.334285 55.35685)
-				(xy 91.747521 55.185682) (xy 92.174104 55.051182) (xy 92.610785 54.954371) (xy 93.054242 54.89599)
-				(xy 93.498329 54.8766) (xy 202.503725 54.8766)
 			)
 		)
 	)
@@ -232554,36 +233990,6 @@
 		)
 	)
 	(zone
-		(layer "In2.Cu")
-		(uuid "c5aaee8f-b436-41a3-8981-89533e72729e")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.000001)
-		)
-		(min_thickness 0.127)
-		(fill
-			(thermal_gap 0.304)
-			(thermal_bridge_width 0.304)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 202.6281 146.8766) (xy 208.6281 146.8766) (xy 208.6281 150.006371) (xy 208.60871 150.450458)
-				(xy 208.550329 150.893915) (xy 208.453518 151.330596) (xy 208.319018 151.757179) (xy 208.14785 152.170415)
-				(xy 207.941317 152.567161) (xy 207.700991 152.944396) (xy 207.428702 153.29925) (xy 207.126522 153.629022)
-				(xy 206.79675 153.931202) (xy 206.441896 154.203491) (xy 206.064661 154.443817) (xy 205.667915 154.65035)
-				(xy 205.254679 154.821518) (xy 204.828096 154.956018) (xy 204.391415 155.052829) (xy 203.947958 155.11121)
-				(xy 203.503871 155.1306) (xy 93.498329 155.1306) (xy 93.054242 155.11121) (xy 92.610785 155.052829)
-				(xy 92.174104 154.956018) (xy 91.747521 154.821518) (xy 91.334285 154.65035) (xy 90.937539 154.443817)
-				(xy 90.560304 154.203491) (xy 90.20545 153.931202) (xy 89.875678 153.629022) (xy 89.573498 153.29925)
-				(xy 89.301209 152.944396) (xy 89.060883 152.567161) (xy 88.85435 152.170415) (xy 88.683182 151.757179)
-				(xy 88.548682 151.330596) (xy 88.451871 150.893915) (xy 88.39349 150.450458) (xy 88.3741 150.006371)
-				(xy 88.3741 146.8766) (xy 94.3741 146.8766) (xy 94.3741 144.8766) (xy 202.6281 144.8766)
-			)
-		)
-	)
-	(zone
 		(net "32V")
 		(layer "In2.Cu")
 		(uuid "c97d8995-b409-46ad-b0cb-86c25d19dedb")
@@ -232698,31 +234104,6 @@
 				(xy 134.7037 91.312726) (xy 134.7037 88.518726) (xy 132.9257 86.740726) (xy 132.9257 86.106474)
 				(xy 133.395974 85.6362) (xy 136.9135 85.6362) (xy 136.9135 88.900474) (xy 139.364226 91.3512) (xy 140.0377 91.3512)
 				(xy 140.0377 85.598474) (xy 140.253974 85.3822) (xy 142.920226 85.3822)
-			)
-		)
-	)
-	(zone
-		(layer "In2.Cu")
-		(uuid "f390a6f4-c189-41df-8c11-0787282be512")
-		(hatch edge 0.5)
-		(priority 6)
-		(connect_pads
-			(clearance 0.000001)
-		)
-		(min_thickness 0.127)
-		(fill
-			(thermal_gap 0.304)
-			(thermal_bridge_width 0.304)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 202.6281 65.1306) (xy 94.3741 65.1306) (xy 94.3741 63.1306) (xy 88.3741 63.1306) (xy 88.3741 60.000829)
-				(xy 88.39349 59.556742) (xy 88.451871 59.113285) (xy 88.548682 58.676604) (xy 88.683182 58.250021)
-				(xy 88.85435 57.836785) (xy 89.060883 57.440039) (xy 89.301209 57.062804) (xy 89.573498 56.70795)
-				(xy 89.875678 56.378178) (xy 90.20545 56.075998) (xy 90.560304 55.803709) (xy 90.937539 55.563383)
-				(xy 91.334285 55.35685) (xy 91.747521 55.185682) (xy 92.174104 55.051182) (xy 92.610785 54.954371)
-				(xy 93.054242 54.89599) (xy 93.498329 54.8766) (xy 202.6281 54.8766)
 			)
 		)
 	)

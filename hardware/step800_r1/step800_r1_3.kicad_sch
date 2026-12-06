@@ -17276,7 +17276,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 156.21 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -19751,7 +19751,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 163.83 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -20431,7 +20431,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 39.37 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -20760,7 +20760,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 163.83 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -21640,7 +21640,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 31.75 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -23452,7 +23452,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 163.83 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -24684,7 +24684,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -28088,7 +28088,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 31.75 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -28180,7 +28180,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 39.37 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -29918,7 +29918,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 39.37 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -30624,7 +30624,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 31.75 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -30716,7 +30716,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 163.83 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -31341,7 +31341,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 156.21 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -31731,7 +31731,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 31.75 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -34672,7 +34672,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 156.21 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -37181,7 +37181,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:LED-0603"
+		(property "Footprint" "step800_r1:LED-0603_SparkFun-LED"
 			(at 156.21 149.86 0)
 			(hide yes)
 			(show_name no)

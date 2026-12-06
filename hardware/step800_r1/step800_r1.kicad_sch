@@ -24430,7 +24430,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "step800_r1:TSSOP16"
+		(property "Footprint" "step800_r1:TSSOP16_SparkFun-IC-Logic"
 			(at 156.21 184.15 0)
 			(hide yes)
 			(show_name no)
