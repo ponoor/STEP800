@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "step800_r1-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/step800_r1-eagle-import.kicad_sym") (options "") (descr ""))
+)

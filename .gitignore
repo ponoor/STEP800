@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Dropbox
+.dropbox
+.dropbox.attr
+.dropbox.cache
+
+# KiCad (lock, local settings, local history, backups, caches)
+*.lck
+*.kicad_prl
+.history/
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+
+# EAGLE backups (.b#1, .s#1, .l#1 ...)
+*.[bsl]#[0-9]
+
+# Python
+__pycache__/
+*.pyc
